@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / assistants
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Personal / temporary
+*.tmp
+*.temp
+*.bak
+draft_*
+todo_*
+notes_*
+*.local.md
+
+# Maintainer-only / private notes (never publish)
+CONTEXT.md
+HOW_TO_PUBLISH.md
+
+# Test outputs (we don't commit testers' actual resumes)
+test_outputs/
+tester_results/
+*test_personal*
+
+# Compressed
+*.zip
+*.tar.gz
+
+# Office temp
+~$*

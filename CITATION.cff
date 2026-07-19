@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+title: "Tailored Resume: a bilingual, anti-exaggeration resume-tailoring prompt system"
+abstract: "A free, open-source prompt system that turns any LLM into a resume strategist and writing coach that learns your background through a real conversation. It tailors a resume to a specific job posting, refuses to exaggerate, and works in English and Persian. No installation or API key required."
+type: software
+authors:
+  - family-names: "Laam"
+    given-names: "Reyhaneh"
+version: "5.0.0"
+date-released: "2026-07-19"
+license: "CC-BY-NC-ND-4.0"
+keywords:
+  - "resume"
+  - "cv"
+  - "prompt-engineering"
+  - "large-language-models"
+  - "bilingual"
+  - "persian"
+  - "farsi"
+  - "job-search"
+  - "ats"
+repository-code: "https://github.com/Reyhanehl/tailored-resume"
+url: "https://github.com/Reyhanehl/tailored-resume"

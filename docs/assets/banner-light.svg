@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Tailored Resume banner">
+  <!-- document glyph -->
+  <g transform="translate(48,25)">
+    <path d="M0 12 Q0 0 12 0 H86 L112 26 V128 Q112 140 100 140 H12 Q0 140 0 128 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+    <path d="M86 0 L86 20 Q86 26 92 26 L112 26 Z" fill="#bfdbfe"/>
+    <!-- name line (largest) -->
+    <rect x="18" y="30" width="66" height="9" rx="4.5" fill="#1e3a8a"/>
+    <!-- professional title line (smaller, lighter) -->
+    <rect x="26" y="46" width="50" height="5" rx="2.5" fill="#93c5fd"/>
+    <!-- contact line -->
+    <rect x="30" y="57" width="42" height="3.5" rx="1.75" fill="#cbd5e1"/>
+    <!-- body lines -->
+    <rect x="18" y="72" width="76" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="18" y="82" width="70" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="18" y="92" width="76" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="18" y="102" width="58" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="18" y="118" width="44" height="4" rx="2" fill="#cbd5e1"/>
+    <!-- check badge -->
+    <circle cx="104" cy="116" r="20" fill="#10b981"/>
+    <path d="M94 116 L101 123 L114 108" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- wordmark -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="205" y="78" font-size="46" font-weight="700" fill="#111827">Tailored Resume</text>
+    <text x="207" y="112" font-size="19" fill="#4b5563">One resume per posting. Every line defensible in the interview.</text>
+    <text x="207" y="146" font-size="17" fill="#6b7280" direction="rtl" unicode-bidi="plaintext" text-anchor="end">&#x200F;برای هر آگهی یک رزومه، که پشت هر خطش می‌تونی بایستی</text>
+    <text x="207" y="172" font-size="14" fill="#9ca3af">English + &#x641;&#x627;&#x631;&#x633;&#x6CC;&#160;&#160;&#183;&#160;&#160;Works in any LLM chat&#160;&#160;&#183;&#160;&#160;No API key, no fees</text>
+  </g>
+</svg>
