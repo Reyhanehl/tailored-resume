@@ -464,6 +464,6 @@ This is the Persian edition of the project's README. The project itself is a **r
 
 **اگه این پروژه کمکت کرد به مصاحبه‌ای برسی که می‌تونی با اطمینان واردش بشی — با یه ⭐ به ریپو کمک کن بقیه هم پیداش کنن.**
 
-سازنده: **Reyhaneh Laam** · [GitHub](https://github.com/Reyhanehl) · [LinkedIn](https://www.linkedin.com/in/reyhaneh-l-68319b376)
+سازنده: **Reyhaneh Laam** · [GitHub](https://github.com/Reyhanehl) · [LinkedIn](https://www.linkedin.com/in/reyhaneh-l)
 
 </div>

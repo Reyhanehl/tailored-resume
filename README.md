@@ -489,6 +489,6 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 
 **If this helped you land an interview you could actually walk into with confidence — ⭐ star the repo so others find it.**
 
-Built by **Reyhaneh Laam** · [GitHub](https://github.com/Reyhanehl) · [LinkedIn](https://www.linkedin.com/in/reyhaneh-l-68319b376)
+Built by **Reyhaneh Laam** · [GitHub](https://github.com/Reyhanehl) · [LinkedIn](https://www.linkedin.com/in/reyhaneh-l)
 
 </div>
