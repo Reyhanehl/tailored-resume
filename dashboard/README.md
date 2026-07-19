@@ -6,6 +6,8 @@ A **local, offline viewer** for the prompt's output. You paste what the LLM gave
 
 ## How to use it
 
+> 📥 **Opening it from GitHub:** clicking `index.html` on GitHub only shows its code, GitHub does not run web pages. Download the file first, on the repo's main page use **Code → Download ZIP** (or the **Download raw file** button on this file), then double-click `index.html`.
+
 1. Open `index.html` in any browser (double-click it; nothing to install).
 2. Finish a session with any prompt from [`../prompts/`](../prompts/), then copy the final resume output **including the Tailoring Report** from the chat.
 3. Paste into the box and press **Render**.

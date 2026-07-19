@@ -146,6 +146,8 @@ flowchart TD
 
 The repo includes a **local, offline visual dashboard**: open [`dashboard/index.html`](dashboard/index.html) in any browser (double-click, nothing to install), paste the LLM's final output, and see your resume rendered as a real page next to the analysis that came with it.
 
+> 📥 **How to open it:** clicking `index.html` on GitHub only shows its code, GitHub does not run web pages. To use the dashboard, download it first: on the repo's main page use the green **Code → Download ZIP** (or the file's **Download raw file** button), then double-click `index.html` to open it in your browser. It runs fully offline, so your resume never leaves your computer.
+
 <div align="center">
 <img src="docs/assets/dashboard-preview.svg" alt="Dashboard preview: rendered resume page next to keyword, gap, and interview-talking-point cards" width="840">
 </div>
