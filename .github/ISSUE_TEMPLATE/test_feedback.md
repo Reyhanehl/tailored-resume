@@ -21,7 +21,7 @@ assignees: ''
 - **Prompt file used:** [which file, e.g. master-prompt-en-full.md, master-prompt.md, v4-lean, v4-restated, and the release version from CHANGELOG.md, currently v5.0.0]
 - **Approximate time spent:** [< 10 min / 10–20 / 20–40 / 40–60 / > 1 hour]
 
-## 14 essential questions
+## 15 essential questions
 
 ### Q1. Did the prompt run all phases in order, or did the LLM skip or merge steps?
 [Yes / Mostly with 1 skip / Mostly with 2+ skips / No, significantly different flow]
@@ -61,16 +61,19 @@ assignees: ''
 ### Q10. Did bullets reference specific moments and phrasings from your interview, or were they flattened?
 [Used my actual moments / Some did, some didn't / Mostly generic / Fully generic, no interview material visible]
 
-### Q11. Did the page length match your seniority level?
+### Q11. What is your seniority level?
+[Entry-level / Mid-level / Senior / Executive]
+
+### Q12. Did the page length match your seniority level?
 [Yes / Too short / Too long / Was 1.5 pages (awkward) / N/A]
 
-### Q12. Did the Gap Visibility step fire (skill-gap snapshot before depth choice)?
+### Q13. Did the Gap Visibility step fire (skill-gap snapshot before depth choice)?
 [Yes, informational / Yes, but felt advisory or discouraging / Yes, duplicated Module 09 / No / Don't remember]
 
-### Q13. Was Post-Coaching (Module 09 skill plan + interview prep) helpful?
+### Q14. Was Post-Coaching (Module 09 skill plan + interview prep) helpful?
 [Very useful / Somewhat / Not useful / Offered but I declined / Wasn't offered]
 
-### Q14. Best moment + most disappointing moment of the process?
+### Q15. Best moment + most disappointing moment of the process?
 [Open response]
 
 ---

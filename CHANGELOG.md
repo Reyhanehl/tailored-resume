@@ -8,7 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
-- Nothing yet. Next milestones: Test 3 (formal structured testing, `testing/test-3-protocol.md`), native Persian review of the remaining Persian passages, Porsline survey update (manual, owner), and the Job Miner bot integration discussion.
+### Changed
+- **Tester survey gained a seniority-level question.** A new Q11 ("What is your seniority level?" — Entry-level / Mid-level / Senior / Executive) now precedes the page-length question in both survey files (`testing/tester-survey-en.md`, `-fa.md`) and the GitHub Test Feedback issue template, so the page-length answer can be read against the tester's actual level. The main survey is now 15 questions (count updated in README, FAQ, CONTRIBUTING, all bilingual); the Persian page-length answer's top tier was aligned to «مدیر اجرایی=۲-۳» to match. Owner reminder: mirror the new seniority field into the Porsline form.
+
+- Next milestones: Test 3 (formal structured testing, `testing/test-3-protocol.md`), native Persian review of the remaining Persian passages, Porsline survey update (manual, owner), and the Job Miner bot integration discussion.
 
 ---
 

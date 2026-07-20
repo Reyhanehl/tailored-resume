@@ -37,7 +37,7 @@
 
 ---
 
-## Section 2 — 14 main questions
+## Section 2 — 15 main questions
 
 ### Q1. Did the prompt run all phases in order, or did the LLM skip or merge steps?
 - Yes — all phases in order
@@ -104,28 +104,34 @@
 - Mostly generic — interview detail didn't reach the resume
 - Fully generic claims, no interview material visible
 
-### Q11. Did the page length match your seniority level appropriately?
+### Q11. What is your seniority level?
+- Entry-level
+- Mid-level
+- Senior
+- Executive
+
+### Q12. Did the page length match your seniority level appropriately?
 - Yes — matched my seniority (entry=1, mid=1-2, senior=2, exec=2-3)
 - Too short for my seniority
 - Too long for my seniority
 - Was 1.5 pages (awkward length)
 - N/A / didn't check
 
-### Q12. Did the Gap Visibility step fire (the informational skill-gap snapshot before depth choice)?
+### Q13. Did the Gap Visibility step fire (the informational skill-gap snapshot before depth choice)?
 - Yes, and it was informational/non-advisory as intended
 - Yes, but it felt discouraging or advisory
 - Yes, but it duplicated Module 09 Part A
 - No, didn't fire / skipped
 - N/A / don't remember
 
-### Q13. Was the Post-Coaching module (skill plan + interview prep, Module 09) helpful?
+### Q14. Was the Post-Coaching module (skill plan + interview prep, Module 09) helpful?
 - Very useful — practical and specific
 - Somewhat useful
 - Not useful — too generic
 - Offered, but I declined
 - Wasn't offered
 
-### Q14. Best moment + most disappointing moment of the process?
+### Q15. Best moment + most disappointing moment of the process?
 [Open text]
 
 ---

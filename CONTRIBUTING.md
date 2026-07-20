@@ -15,7 +15,7 @@ This project improves through real usage. The single most useful thing you can d
 1. Use the prompt on a real or representative job posting
 2. Note any failure modes (skipped steps, wrong outputs, awkward phrasing, regional missteps)
 3. Share what you found, through either channel:
-   - **Option 1 — the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** (fastest): a structured 14-question form, bilingual, about 5–10 minutes
+   - **Option 1 — the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** (fastest): a structured 15-question form, bilingual, about 5–10 minutes
    - **Option 2 — a [Test Feedback issue](.github/ISSUE_TEMPLATE/test_feedback.md)** (public and discussable on GitHub)
 4. Include: which LLM and plan, which language, which path (Full Rewrite or Quick Fix), and what specifically went wrong (or right)
 

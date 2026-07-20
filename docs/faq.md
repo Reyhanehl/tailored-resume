@@ -181,7 +181,7 @@ Yes, but **redact personal information** before sharing in a public GitHub issue
 ## Contributing
 
 ### I tested the prompt — how do I share feedback?
-The fastest channel is the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** — the structured 14-question survey we developed for testing, bilingual, about 5–10 minutes. If you prefer GitHub (public, discussable), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead; it covers the same questions.
+The fastest channel is the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** — the structured 15-question survey we developed for testing, bilingual, about 5–10 minutes. If you prefer GitHub (public, discussable), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead; it covers the same questions.
 
 ### My LLM produced something weird — is this a bug?
 Probably yes. LLMs are stochastic so occasional weirdness is expected, but patterns of weirdness are bugs. Open a [bug report](../.github/ISSUE_TEMPLATE/bug_report.md) with reproduction steps.
