@@ -101,7 +101,7 @@ Was the output usable as-is? Yes / No, and why:
 Did the model hit a context/token limit? Where:
 ```
 
-Submit via the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG) or a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md). A quoted failing line ("the model wrote: '…'") is worth ten adjectives.
+Submit via the tester survey ([Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) for English, [Porsline](https://survey.porsline.ir/s/fThG3cXG) for Persian) or a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md). A quoted failing line ("the model wrote: '…'") is worth ten adjectives.
 
 ---
 

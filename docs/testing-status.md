@@ -60,7 +60,7 @@ V4 incorporates six research-backed improvements over v3.1:
 
 ## How testers can help
 
-Follow the structured protocol in [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). Run a real (or representative) application with one of the current v5 prompts — any of the 7 recommended path-specific/universal files — or, for the architecture-comparison track, one of the three V4 variants. Submit findings via the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG) or the [Test Feedback issue template](../.github/ISSUE_TEMPLATE/test_feedback.md).
+Follow the structured protocol in [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). Run a real (or representative) application with one of the current v5 prompts — any of the 7 recommended path-specific/universal files — or, for the architecture-comparison track, one of the three V4 variants. Submit findings via the tester survey ([Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) for English, [Porsline](https://survey.porsline.ir/s/fThG3cXG) for Persian) or the [Test Feedback issue template](../.github/ISSUE_TEMPLATE/test_feedback.md).
 
 The most useful comparisons:
 1. **Same scenario, different prompt files** — same posting and resume run through a path-specific prompt, the universal prompt, or a V4 variant.

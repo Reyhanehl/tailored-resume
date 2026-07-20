@@ -1,14 +1,14 @@
 ---
 name: 📝 Test Feedback
-about: Share your experience testing the prompt (alternative to the Porsline survey)
+about: Share your experience testing the prompt (alternative to the survey form)
 title: '[Test] '
 labels: test-feedback
 assignees: ''
 ---
 
-> **Heads up:** the preferred way to share test feedback is the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** — it's faster and gives us better-structured data.
+> **Heads up:** the fastest way to share test feedback is the tester survey — **[Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)** (English) or **[Porsline](https://survey.porsline.ir/s/fThG3cXG)** (Persian). It gives us better-structured data.
 >
-> This GitHub issue template is the alternative if you can't access Porsline, or if you want a specific finding to be publicly visible. Use whichever works for you. Real-world feedback is the most valuable contribution to this project — be honest; critical feedback is more useful than polite feedback.
+> This GitHub issue template is the alternative if you can't access the survey forms, or if you want a specific finding to be publicly visible. Use whichever works for you. Real-world feedback is the most valuable contribution to this project — be honest; critical feedback is more useful than polite feedback.
 
 ---
 

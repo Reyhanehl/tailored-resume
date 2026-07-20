@@ -1,6 +1,6 @@
 # Tester Survey — English (reference copy)
 
-> **Primary channel: the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG).** This file is a reference copy of the questions so you can preview what you'll be asked. Submit your actual answers on Porsline.
+> **Primary channel: the [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA).** This file is a reference copy of the questions so you can preview what you'll be asked; submit your actual answers on the form. Persian speakers can use the [Persian survey on Porsline](https://survey.porsline.ir/s/fThG3cXG) instead.
 
 ---
 
@@ -138,7 +138,7 @@
 
 ## Section 2b — New questions for v5.0.0+ prompts (structure, summary, dashboard)
 
-> Added 2026-07-18 after the structure upgrade (name-first header, role intros, bold bullet labels, skills split, Q13 summary, dashboard). If your Porsline form predates these, answer them in the open-feedback box.
+> Added 2026-07-18 after the structure upgrade (name-first header, role intros, bold bullet labels, skills split, Q13 summary, dashboard). These are already in the Google Form; on any older form, answer them in the open-feedback box.
 
 ### N1. Which prompt file did you use?
 - A path-specific prompt (en/fa × full/quickfix/academic), standard version

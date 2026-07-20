@@ -53,11 +53,11 @@ For a more demanding test, try one of these on a separate clean chat:
 
 ### Fill out the survey
 
-The primary way to submit feedback is the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** — fastest channel, structured data, takes 5–10 minutes.
+The primary way to submit feedback is the tester survey — fastest channel, structured data, takes 5–10 minutes: the **[Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)** for English, or the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** for Persian.
 
-If you'd prefer to submit via GitHub (e.g., you want a finding to be publicly visible, or can't access Porsline), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template has the same questions.
+If you'd prefer to submit via GitHub (e.g., you want a finding to be publicly visible, or can't access the forms), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template has the same questions.
 
-You can preview the questions in [`tester-survey-en.md`](tester-survey-en.md) (English) or [`tester-survey-fa.md`](tester-survey-fa.md) (Persian) before taking the Porsline survey.
+You can preview the questions in [`tester-survey-en.md`](tester-survey-en.md) (English) or [`tester-survey-fa.md`](tester-survey-fa.md) (Persian) before taking the survey.
 
 ### Submit feedback
 

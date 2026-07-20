@@ -6,15 +6,16 @@ This folder contains everything you need to help test the prompt and submit stru
 
 ## How to submit feedback
 
-**Primary channel: the Porsline survey**
+**Primary channel: the tester survey**
 
-We use a Porsline-hosted survey to collect test feedback. It's the fastest way to share your experience and gives us the most structured data.
+We collect test feedback through a structured survey — the fastest way to share your experience and the most useful data for us:
 
-🔗 **Take the survey here:** [`https://survey.porsline.ir/s/fThG3cXG`]
+- 🇬🇧 **English:** [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)
+- 🇮🇷 **Persian:** [Porsline survey](https://survey.porsline.ir/s/fThG3cXG)
 
-The survey is bilingual (English questions for English-speaking testers, Persian questions for Persian-speaking testers) and takes about 5–10 minutes after you finish testing.
+Either takes about 5–10 minutes after you finish testing.
 
-If you prefer GitHub (e.g., you want public discussion of a specific finding, or you can't access Porsline), you can open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template covers the same essential questions.
+If you prefer GitHub (e.g., you want public discussion of a specific finding, or you can't access the forms), you can open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template covers the same essential questions.
 
 ## Files in this folder
 
@@ -22,7 +23,7 @@ If you prefer GitHub (e.g., you want public discussion of a specific finding, or
 |---|---|
 | `test-protocol.md` | Step-by-step testing protocol with variety guidelines (start here) |
 | `test-3-protocol.md` | Structured Test 3 protocol: adversarial scenarios that validate Edits I–Y and Academic mode, with a per-edit scorecard |
-| `tester-survey-en.md` | English survey questions (reference copy — primary form is on Porsline) |
+| `tester-survey-en.md` | English survey questions (reference copy — primary form is the Google Form) |
 | `tester-survey-fa.md` | Persian survey questions (reference copy — primary form is on Porsline) |
 
 ## How to test
@@ -32,7 +33,7 @@ If you prefer GitHub (e.g., you want public discussion of a specific finding, or
 3. Open a **fresh chat** with your chosen LLM (Claude / ChatGPT / Gemini)
 4. Paste the prompt
 5. Run through the flow with a real or representative job posting
-6. **Take the [Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** — or open a [GitHub issue](../.github/ISSUE_TEMPLATE/test_feedback.md) if you prefer
+6. **Take the survey** — [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) (English) or [Porsline](https://survey.porsline.ir/s/fThG3cXG) (Persian) — or open a [GitHub issue](../.github/ISSUE_TEMPLATE/test_feedback.md) if you prefer
 
 ## What we look for
 
