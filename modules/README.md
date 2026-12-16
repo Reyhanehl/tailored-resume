@@ -1,8 +1,8 @@
 # Modules
 
-This folder contains the 16 modular components of the master prompts in SKILL.md format. Each module is self-contained with a YAML description field, suitable for use in:
+This folder contains the 16 modular components of the master prompts. Each full module is self-contained and opens with a short YAML header (a `name` and a `description` field), the same kind of header Agent Skills use. They are flat numbered files, not packaged skills: a real skill is a folder of its own with a `SKILL.md` file inside, so to install a module as a skill, give it its own folder and name the file `SKILL.md`. The compressed twins in `compressed/` carry no header. The modules are suitable for use in:
 
-- Claude Projects (as individual skill files)
+- Claude Projects (as project knowledge files)
 - ChatGPT Custom GPTs (as instruction files)
 - Gemini Gems (as configuration)
 - Any agent-aware platform that supports skill-based routing
@@ -11,7 +11,7 @@ If you want a single-file version to paste into a regular chat, use [`../prompts
 
 ## Module map
 
-**Core modules (00–09).** Every prompt is built from a subset of these; the build recipes in [`../build.py`](../build.py) (`python build.py --list`) show which modules each prompt uses.
+**Core modules (00 to 09).** Every prompt is built from a subset of these; the build recipes in [`../build.py`](../build.py) (`python build.py --list`) show which modules each prompt uses.
 
 | File | Purpose |
 |---|---|
@@ -50,8 +50,8 @@ If you want a single-file version to paste into a regular chat, use [`../prompts
 ## How to use as a Claude Project
 
 1. Create a new Claude Project
-2. Upload the modules matching your path as project knowledge — the build recipes in [`../build.py`](../build.py) show which modules each prompt uses (`python build.py --list`)
-3. **Exclude the two `_styleB` files.** They are alternative-style references, not part of any recipe — uploading both orchestrators would give the Project two conflicting instruction sets
+2. Upload the modules matching your path as project knowledge; the build recipes in [`../build.py`](../build.py) show which modules each prompt uses (`python build.py --list`)
+3. **Exclude the two `_styleB` files.** They are alternative-style references, not part of any recipe, and uploading both orchestrators would give the Project two conflicting instruction sets
 4. Include the academic pair only for academic CVs (it replaces the industry interview and output modules)
 5. The Project will route to relevant modules based on the conversation phase
 

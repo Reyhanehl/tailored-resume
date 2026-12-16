@@ -246,7 +246,7 @@ For the Iranian domestic market and Persian-language resumes.
 - Job titles: keep widely-recognized English titles in English when that is how the field refers to them.
 
 ## Dates
-Persian (Jalali) calendar, month name + 4-digit year («فروردین ۱۴۰۲ - شهریور ۱۴۰۳»). Persian numerals in body text. If applying internationally, offer dual dating (Gregorian in parentheses).
+Persian (Jalali) calendar, month name + 4-digit year, joined with «تا», never a dash («فروردین ۱۴۰۲ تا شهریور ۱۴۰۳»). Persian numerals in body text. If applying internationally, offer dual dating (Gregorian in parentheses).
 
 ## Humility calibration
 Soften OWNERSHIP claims to collective framing («در کنار تیم...»); keep every number and scope detail. Apply in English too for Iranian-market English resumes, when the work was genuinely collaborative.

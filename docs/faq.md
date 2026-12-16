@@ -38,7 +38,7 @@ Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5�
 You can upload a PDF resume if your LLM supports file uploads (Claude does, ChatGPT does, Gemini does in many tiers). Or paste the text directly. Both work.
 
 ### Can I run the prompt as a Claude Project / Custom GPT / Gemini Gem?
-Yes — the modular files in [`modules/`](../modules/) are SKILL.md-formatted exactly for this. Each module is self-contained with its own description field. Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
+Yes, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files (to install one as a real skill, give it a folder of its own and name the file `SKILL.md`). Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
 
 ---
 
@@ -106,7 +106,7 @@ The entire prompt is bilingual. When you choose Persian at the start, the conver
 
 - Mirrored F-pattern (RTL) layout
 - Tahoma / Vazirmatn / IRANSans fonts
-- Persian/Jalali calendar (فروردین ۱۴۰۲ – شهریور ۱۴۰۳)
+- Persian/Jalali calendar (فروردین ۱۴۰۲ تا شهریور ۱۴۰۳)
 - Humility framing (preserves numbers, softens ownership)
 - Optional photo (most companies expect; default is to include unless you opt out)
 - Conditional personal details (only if posting requires age/marital status)

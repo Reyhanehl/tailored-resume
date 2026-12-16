@@ -15,6 +15,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Next milestones: Test 3 (formal structured testing, `testing/test-3-protocol.md`), native Persian review of the remaining Persian passages, Porsline survey update (manual, owner), and the Job Miner bot integration discussion.
 
+### Fixed (consistency review, 2026-12-16)
+Triggered by a read-only review of the repo on 2026-12-16; each point was confirmed against the files before editing. Prompts regenerated with `build.py`; `build.py --check` clean.
+- **Date ranges now use "to" / «تا» everywhere.** Module 04A showed "March 2021 - June 2023" and Module 04B (and its compressed twin) «فروردین ۱۴۰۲ - شهریور ۱۴۰۳», while Module 07, both Word templates and the dashboard sample already used "to" / «تا», as the punctuation rule in Module 02 prefers. Both region modules now say "joined with to / «تا», never a dash"; the date examples in README, README.fa and the FAQ were aligned.
+- **Duplicate banned-words row merged.** Module 02 listed "Visionary / Strategic thinker" twice with two different replacements; one row now carries both.
+- **Intake wording (Module 06).** The vague-posting step said "two options" (English and Persian) but lists three; now "three". The brief no longer ends with "Ready to start the discovery interview? I'll ask you 12 questions", which promised an interview before Gap Visibility and the Depth Choice (where the user may pick Quick Fix); it now names those next steps.
+- **styleB pair re-synced by hand (outside the build).** The styleB orchestrator still said "Stay under 14 questions" and asked the output-language question right after Q12, skipping Q13 and the Confirmation Gate; both now match the main orchestrator. Its silent audit was missing seven checks the main printed checklist has (no em/en dash, banned words, decorative skill bars, photo by region, honest scope labels, bullet-level trimming, known-for sentence only if answered) and treated Quick Fix like Full Rewrite on the honesty pass; it now has twelve checks, and the styleB output module's Step 0 lists the same twelve. The styleB templates lost their spaced-hyphen separators ("FULL NAME - largest", "Company Name - City", "Month Year - Present") and now show the one-line contact rule.
+- **"SKILL.md format" claim corrected.** `modules/README.md` and the FAQ (English and Persian) said the modules are SKILL.md-formatted. They are flat files with a name/description header like the one Agent Skills use, not skill folders, and the compressed twins have no header; the docs now say so and explain how to turn one into a real skill.
+- **README dashes removed.** The project bans em and en dashes, but `README.md` still had 67 in its prose (the build only sweeps generated prompts). All replaced by commas, colons, parentheses or "to"; `modules/README.md` lost its 3 as well. Other public docs still contain dashes (about 600, mostly in README.fa, how-it-works and the FAQ pair); whether to sweep them is the owner's call.
+
 ---
 
 ## [5.0.0] - 2026-07-19

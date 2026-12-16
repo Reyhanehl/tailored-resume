@@ -59,7 +59,7 @@ Apply this module when the user has chosen Option 1 ("English resume, Western ma
 
 - ✅ Contact info in the **body** of the document, not in the header/footer
 - ✅ Standard section headings exactly as listed above ("Professional Experience" not "Career Journey")
-- ✅ Full month and four-digit year for dates: **"March 2021 - June 2023"**, not "Mar 2021" or "03/21"
+- ✅ Full month and four-digit year for dates, joined with "to": **"March 2021 to June 2023"**, not "Mar 2021", "03/21", or a dash between the dates (see the punctuation rule in Module 02)
 - ✅ Standard web-safe fonts: **Arial, Calibri, Garamond, Georgia, Times New Roman**, on the standard scale (name 26pt, title line 14pt, section headings 14pt, body 11pt, contact line 10pt)
 - ✅ Acronyms spelled out the first time, then abbreviated: "Search Engine Optimization (SEO)" then "SEO"
 - ✅ Standard bullet points (• or solid round bullets only)

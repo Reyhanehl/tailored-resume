@@ -11,7 +11,7 @@ This is the last step. Run it only after Module 05 (Honesty Audit) has been comp
 
 ## Step 0 - Run the Pre-Generation Audit (mandatory)
 
-Before asking the template question or generating any output, run the **Pre-Generation Audit** defined in Module 00 (Master Orchestrator). All ten checks (Header, Calibration, Education dates, Career detours, Keyword mirror, Structure, Own-title sections, Persian/RTL language, Source contamination, Honesty pass) must pass.
+Before asking the template question or generating any output, run the **Pre-Generation Audit** defined in Module 00 (Master Orchestrator). All twelve checks (Header, Calibration, Education dates, Career detours, Trim and known-for, Keyword mirror, Structure, Own-title sections, Persian/RTL language, Source contamination, Output hygiene, Honesty pass) must pass.
 
 The audit is not optional and not implicit. It runs at this point, every time, regardless of how confident the model feels about earlier instructions. Long-prompt salience decay is the failure mode this audit prevents.
 
@@ -113,12 +113,12 @@ Use the appropriate Markdown structure based on the user's resume-language choic
 Deliver the resume as **clean Markdown** so the user can paste it into Word, Google Docs, or any template. Use this exact structure:
 
 ```markdown
-# [FULL NAME - largest, bold, centered]
+# [FULL NAME, largest, bold, centered]
 
 *[Target job title from the posting, its role keywords, smaller and lighter than the name, centered]*
 
-**Phone:** +X XXX XXX XXXX  |  **Email:** name@email.com  |  **City, Country**
-**LinkedIn:** linkedin.com/in/username  |  **Portfolio:** website.com
+**Phone:** +X XXX XXX XXXX  |  **Email:** name@email.com  |  **City, Country**  |  **LinkedIn:** linkedin.com/in/username  |  **Portfolio:** website.com
+[ALL contact information on this ONE line, " | " separators; drop any field the user does not have]
 
 ---
 
@@ -143,7 +143,7 @@ Deliver the resume as **clean Markdown** so the user can paste it into Word, Goo
 ## PROFESSIONAL EXPERIENCE
 
 ### **Job Title**
-Company Name - City, Country  |  Month Year - Present
+Company Name, City, Country  |  Month Year to Present
 
 [Role intro, 1-3 lines: mandate + scope with sourced numbers. Bullets carry achievements; intro carries context.]
 
@@ -153,7 +153,7 @@ Company Name - City, Country  |  Month Year - Present
 - [Bullet 4 if needed]
 
 ### **Previous Job Title**
-Previous Company - City, Country  |  Month Year - Month Year
+Previous Company, City, Country  |  Month Year to Month Year
 
 - [Bullet 1]
 - [Bullet 2]
@@ -188,9 +188,9 @@ Previous Company - City, Country  |  Month Year - Month Year
 For Persian resumes, output in Markdown with right-to-left direction markers and Persian section headings:
 
 ```markdown
-# [نام و نام خانوادگی - درشت‌ترین متن، وسط‌چین]
+# [نام و نام خانوادگی، درشت‌ترین متن، وسط‌چین]
 
-*[عنوان شغل هدف از آگهی با کلیدواژه‌های نقش موردنظر - کوچک‌تر و کم‌رنگ‌تر از نام، وسط‌چین]*
+*[عنوان شغل هدف از آگهی، با کلیدواژه‌های نقش موردنظر، کوچک‌تر و کم‌رنگ‌تر از نام، وسط‌چین]*
 
 **تلفن:** +۹۸ ۹XX XXX XXXX  |  **ایمیل:** name@email.com  |  **شهر، استان/کشور**  |  **لینکدین:** linkedin.com/in/username  |  **وب‌سایت:** website.com
 

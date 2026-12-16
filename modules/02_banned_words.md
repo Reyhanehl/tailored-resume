@@ -40,13 +40,12 @@ When you encounter them, either:
 | Proven track record | Replace with the actual record: "Delivered [metric] across [N projects / N consecutive quarters]." |
 | Think outside the box | Show the unconventional solution itself and its outcome instead of claiming the trait. |
 | Thrives in fast-paced environments | Show it: "Delivered [X] within [tight deadline] while managing [competing priority]." |
-| Visionary / Strategic thinker | Show the strategy and its result: "Set [direction/plan] that led to [measurable outcome]." |
 | Responsible for / Duties included | Banned phrasing, **every bullet must show impact, not list duties**. Rewrite as "Action verb + what + how + measurable outcome." |
 | Single-handedly / By myself / On my own | ⚠️ Use with caution, not banned outright (Western culture accepts solo credit) but MUST be defensible. If genuinely solo, fine. If exaggerated, replace with "Designed and built" (the verb implies the action). Banned if the work was actually collaborative. |
 | Expert in [X] / Mastery of [X] / Fluent in [X] (as self-label) | Banned as self-label without evidence. Replace with concrete proof: "Designed schema and optimized queries for X" is stronger than "Expert in SQL". For genuine expertise, let the bullet detail prove the level. |
 | Spearheaded / Pioneered / Championed | ⚠️ Often inflated. Acceptable if user truly initiated something new; replace with "Initiated and delivered" or "Launched" if it was just execution of someone else's idea. |
 | World-class / Best-in-class / Top-tier | OMIT, unverifiable self-praise. Replace with the metric or distinction that earned the label (e.g., "Top 5% of teams company-wide by [metric]" with the actual figure). |
-| Visionary / Strategic thinker / Big-picture | Banned as self-label. Replace with evidence of strategy: "Defined 3-year roadmap that prioritized X over Y, resulting in Z". |
+| Visionary / Strategic thinker / Big-picture | Banned as self-label. Show the strategy and its result instead: "Set [direction/plan] that led to [measurable outcome]", for example "Defined 3-year roadmap that prioritized X over Y, resulting in Z". |
 | References available on request | OMIT on an industry resume, this is implied and wastes a line. **Carve-out:** this rule does NOT apply to academic CVs. Academic CVs routinely name referees, and many academic postings request them. On an academic CV, a Referees section with real names, or the line "Referees available on request," is acceptable and often expected. See the academic output module. |
 
 ---

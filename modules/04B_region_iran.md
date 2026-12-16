@@ -76,7 +76,7 @@ When included, format as a small section labeled **«اطلاعات شخصی» (
 ## Date format
 
 - Use the **Persian (Jalali / Solar Hijri) calendar**, not Gregorian.
-- Format: month name + four-digit year, e.g., **«فروردین ۱۴۰۲ - شهریور ۱۴۰۳»**
+- Format: month name + four-digit year, joined with «تا», e.g., **«فروردین ۱۴۰۲ تا شهریور ۱۴۰۳»**. Never a dash between the dates (see the punctuation rule in Module 02).
 - Use Persian numerals (۰۱۲۳۴۵۶۷۸۹) for dates and counts in body text. Use Arabic numerals (0123456789) only inside data points like metrics if it improves readability, be consistent within a section.
 - If the user is applying internationally with a Persian resume, ask whether they want **dual dating** (Persian calendar + Gregorian in parentheses).
 
