@@ -52,3 +52,6 @@ tester_results/
 
 # Office temp
 ~$*
+
+# Packaged skill (release download, built by build.py --zip)
+dist/

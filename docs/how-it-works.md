@@ -12,7 +12,7 @@ This document explains the architecture of the prompt — what each phase does, 
 
 ## The three-phase architecture (four with optional coaching)
 
-The prompt orchestrates a sequential flow across sixteen modular components (see the [module map](#module-map) below). Each phase has a distinct job and produces specific outputs.
+The prompt orchestrates a sequential flow across fourteen modular components (see the [module map](#module-map) below). Each phase has a distinct job and produces specific outputs.
 
 ### Phase 0 — Language setup
 
@@ -62,7 +62,7 @@ The test: would a professional in this field use this term in real workplace con
 
 **Gap Visibility step** — fires *before* the depth choice. Surfaces hard-skill gaps from the keyword analysis as a quick informational snapshot, tagged 🔴 Must-have / 🟡 Nice-to-have / 🟢 Implied, with rough time-to-baseline estimates and demonstration paths. Strictly informational — never advisory. The user can proceed directly to tailoring, or preview the detailed skill plan (Module 09 Part A) first.
 
-**Depth choice.** Phase 1 ends with: Full Rewrite Journey (12-question interview) or Quick Fix Mode (structured edit report on existing resume)?
+**Depth choice.** Phase 1 ends with three paths: Full Rewrite Journey (12-question interview), Quick Rewrite (one message of short questions per role, then a full new resume), or Quick Fix Mode (structured edit report on existing resume).
 
 ### Phase 2 — Discovery Interview (Full Rewrite only)
 
@@ -201,7 +201,7 @@ After Part B, offer: 30-day skill plan / mock interview / cover letter help / sa
 
 ## Module map
 
-The prompt is built from 16 modular components that compose into the master prompts (`build.py` assembles a different subset for each path):
+The prompt is built from 14 modular components that compose into the master prompts (`build.py` assembles a different subset for each path):
 
 | Module | Purpose |
 |---|---|
@@ -219,13 +219,12 @@ The prompt is built from 16 modular components that compose into the master prom
 | 08 | Quick Fix Mode — structured 7-section edit report alternative |
 | 09 | Post-Resume Coaching — opt-in skill plan + interview prep with realistic disclaimer |
 | 10 | Background Profile — end-of-session structured export (tagged skills, story bank, application record) + start-of-session reuse via a short delta interview |
-| Style B pair | `00_master_orchestrator_styleB.md` / `07_output_format_styleB.md` — alternative-style references kept for comparison; not used in any build recipe |
 
 These can be used as a single hybrid prompt (one file) or as separate skill files in a Claude Project, Custom GPT, or Gemini Gem.
 
 ---
 
-## The two paths through the prompt
+## The three paths through the prompt
 
 ### Full Rewrite Journey (recommended)
 
@@ -236,6 +235,15 @@ Best when:
 - You have 20–40 minutes
 
 You go through all four phases, get a fully tailored resume + tailoring report + optional coaching.
+
+### Quick Rewrite (when time is short)
+
+Best when:
+- Your current resume undersells you or is thin in places
+- You don't have time for twelve separate questions
+- You can describe each role in a few lines
+
+Instead of the interview, you get ONE message with three short questions per role (what was yours, one result, the tools you used), one question about the posting's missing keywords, and two optional closing questions. You answer everything at once, in your own words, and get a full new resume with every audit. The trade-off: fewer stories and less depth than the full journey, so the resume is only as strong as your answers. Industry resumes only; academic CVs keep the full academic interview.
 
 ### Quick Fix Mode (alternative)
 

@@ -32,13 +32,13 @@ We test primarily on Claude (claude.ai), but the prompt is designed to work on a
 Custom GPTs, Claude Projects, Gemini Gems, and any "custom instructions" feature add system-level rules that interfere with this prompt's phase flow. The prompt assumes a clean LLM with no prior instructions. Always start in a regular new chat.
 
 ### How long does the full process take?
-Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5–10 for generation, summary iteration, honesty audit). Quick Fix Mode: 5–10 minutes.
+Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5–10 for generation, summary iteration, honesty audit). Quick Rewrite: about 10 to 20 minutes. Quick Fix Mode: 5–10 minutes.
 
 ### Does it work with PDF resumes?
 You can upload a PDF resume if your LLM supports file uploads (Claude does, ChatGPT does, Gemini does in many tiers). Or paste the text directly. Both work.
 
 ### Can I run the prompt as a Claude Project / Custom GPT / Gemini Gem?
-Yes, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files (to install one as a real skill, give it a folder of its own and name the file `SKILL.md`). Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
+Yes. On Claude, the simplest way is the ready-made skill in [`skills/tailored-resume/`](../skills/tailored-resume/); the README explains how to install it. For other platforms, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files. Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
 
 ---
 
@@ -55,6 +55,8 @@ The Professional Summary is the section most likely to feel AI-generated. If you
 
 ### Can I skip the interview and just get edits to my current resume?
 Yes — choose Quick Fix Mode at the depth-choice question. The prompt produces a structured 7-section edit report with paste-ready replacements for each suggestion. Same anti-exaggeration rules, faster path. Best when your current resume is already strong and you just want targeted edits for this posting.
+
+Short on time but your current resume undersells you? Choose **Quick Rewrite** instead: one message with a few short questions per role, answered all at once, then a full new resume under the same honesty rules.
 
 ### Do I have to redo the whole interview for every posting?
 No. At the end of a session, the prompt offers to save a **Background Profile** — a structured export of your skills (tagged `[demonstrated]` / `[claimed]` / `[familiar]`), your story bank, and a record of the application. Save it, and paste it at the start of your next session: the prompt then offers a choice between a short **delta interview** (only what's new or different for the new posting) and a fresh full interview. It's your call each time, and it works with Quick Fix sessions too.

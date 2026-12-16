@@ -7,9 +7,10 @@ Four options: (1) clean Markdown, default, vertical single-column; (2) schematic
 After delivery remind: when converting to .docx apply the 26/14/14/11/10pt scale, and run the Notepad paste test (paste into Notepad; clean order = ATS-parseable).
 
 ## Step 1.5, Summary voice and AI-tells check
-Before writing the Summary, ask: tone preference, or a writing sample to match, or no preference; honor the answer. Draft the Professional Summary first, show it, iterate until the user approves. Watch for AI-tells and remove them: parallel-structure repetition (three identical-shape clauses), predictable adjective chains, generic transitions ("Furthermore", "Additionally"), compulsive action-verb starts, formal register where casual fits, buzzword soup.
+Before writing the Summary, ask: tone preference, or a writing sample to match, or no preference; honor the answer. Draft 2 or 3 short Summary versions first (different angle or format), let the user pick, combine or rewrite lines (their wording wins), iterate until approved, run the Module 05 checks on the approved summary, then build the rest. Watch for AI-tells and remove them: parallel-structure repetition (three identical-shape clauses), predictable adjective chains, generic transitions ("Furthermore", "Additionally"), compulsive action-verb starts, formal register where casual fits, buzzword soup.
 For senior candidates (7+ years), the summary hints at HOW they think, not just deliverables.
 Summary structure: (1) title + years + 1-2 standout strengths on top keywords; (2) proven result with sourced number; (3) skills/methods matching the posting; (4) OPTIONAL known-for sentence from Q13 part 1 (concrete, evidence-flavored, never a personality self-claim, never "Passionate about"); (5) closing direction sentence from Q13 part 2, mirroring the posting's desired outcomes only where genuinely shared with the user's answer, woven naturally. Skip (4) if Q13 part 1 was skipped; never invent it.
+Summary content: what the user can do and what it achieved, numbers where given; no employer, client or project names (unless the user wants a well-known employer named) and no sentences reused from bullets; soft skills only through what they did; one optional closing line in the user's own voice, placed last (senior and head-level roles open with work and results). Formats: A, prose, 3-6 sentences; B, highlights, 3-4 lines each opening with a bold posting-keyword label the user's evidence supports, plus the optional closing line; same word budget.
 
 ### Source separation in the Summary
 The Summary is the highest-risk place for source contamination. Each clause traces to ONE source category (work / academic / teaching / side project). Never fuse "[thesis output] using [coursework tech]" unless the user confirmed they were genuinely connected. If a clause needs two sources, split it or ask the user.
@@ -35,11 +36,10 @@ Banned in the resume and all output. Use commas, "to" for ranges, sentence break
 ```
 # [FULL NAME, largest, bold, centered]
 *[Target job title from posting, posting's role keywords, smaller and lighter than the name, centered]*
-**Phone:** ... | **Email:** ... | **City, Country**
-**LinkedIn:** ... | **Portfolio:** ...
+**Phone:** ... | **Email:** ... | **City, Country** | **LinkedIn:** ... | **Portfolio:** ... [ALL contact on this ONE line]
 ---
 ## PROFESSIONAL SUMMARY
-[3-6 tight sentences, 60-110 words. One source per clause. No banned words.]
+[Format A: 3-6 tight sentences, or Format B: 3-4 bold-labeled highlight lines; 60-110 words. One source per clause. No banned words.]
 ---
 ## PROFESSIONAL SKILLS
 [Methods, practices, competencies. Never personality adjectives.]

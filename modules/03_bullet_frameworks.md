@@ -165,11 +165,12 @@ Splitting is acceptable in exactly one case: when a bullet **genuinely contains 
 ## Universal rules for every bullet (regardless of framework)
 
 1. **Start with an action verb.** Never start with "Responsible for…" or "Duties included…"
-2. **Include a number where possible.** If no exact metric exists, give scope (team size, number of clients, frequency, geographic reach) or relative terms ("reduced from days to hours").
+2. **Include a number where possible.** If no exact metric exists, give scope (team size, number of clients, frequency, geographic reach) or relative terms ("reduced from days to hours"). A metric name without a value is fine only where the user defined it, tracked it or designed for it, and the bullet says which (Module 05).
 3. **Mirror keywords from the job posting** where the user genuinely has the skill.
 4. **No banned words** (see Module 02).
 5. **One claim per bullet.** Don't stack three accomplishments into one sentence, but also don't split one accomplishment into two bullets to pad. One accomplishment = one bullet.
-6. **Past tense for past roles, present tense for current role.** Mixing tenses confuses ATS parsers and readers.
+6. **Tense follows the status of each piece of work, not only the role.** Finished work is past tense, in every role, including the current one (a campaign that ended last month is past tense). Ongoing work is present tense ("Lead", "Run"). Planned or upcoming work uses future or progressive wording ("will run", "preparing") and appears only if the user confirmed the plan is real (Module 05, status words). Keep each bullet consistent within itself.
+7. **AI-assisted work is the user's work.** When the user built something with AI tools they directed (they conceived it, designed it, made the decisions, checked the quality and shipped it), write it as theirs: "built", "created", "designed", adding "through AI-assisted development" (in Persian «به کمک هوش مصنوعی») where the method matters. Never frame them as only "directing" or "prompting", and never define them only by the AI they used. Still honest: do not claim hand-written code or skills the user did not exercise.
 
 ---
 

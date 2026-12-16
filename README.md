@@ -68,7 +68,10 @@ It works for any field, any seniority level, any language combination, and produ
 | Post-resume skill plan + STAR interview prep (opt-in) | ✅ | ❌ |
 | Reusable Background Profile: interview once, reuse for every next posting | ✅ | ❌ |
 | Offline visual dashboard for the result (included) | ✅ | ❌ |
+| Quick Rewrite: one message of short questions when you're short on time | ✅ | ❌ |
 | Optional Quick Fix Mode for already-strong resumes | ✅ | ❌ |
+| Catches underselling too, not just exaggeration | ✅ | ❌ |
+| Installs as a Claude skill (loads only the parts it needs) | ✅ | ❌ |
 | Free, no API key, works in any LLM chat | ✅ | Many paid |
 
 ---
@@ -91,9 +94,9 @@ flowchart TD
     S -->|"A PhD, postdoc, or faculty role"| AC{"CV language?"}
     L -->|"English"| LE{"How much help?"}
     L -->|"Persian"| LP{"How much help?"}
-    LE -->|"Full rewrite"| ENF["master-prompt-en-full.md"]
+    LE -->|"Full or quick rewrite"| ENF["master-prompt-en-full.md"]
     LE -->|"Quick edits"| ENQ["master-prompt-en-quickfix.md"]
-    LP -->|"Full rewrite"| FAF["master-prompt-fa-full.md"]
+    LP -->|"Full or quick rewrite"| FAF["master-prompt-fa-full.md"]
     LP -->|"Quick edits"| FAQ["master-prompt-fa-quickfix.md"]
     AC -->|"English"| ACE["master-prompt-en-academic.md"]
     AC -->|"Persian"| ACP["master-prompt-fa-academic.md"]
@@ -120,6 +123,7 @@ flowchart TD
 - Conversation language doesn't change which file to use; pick by **resume output language and market**. A Persian-speaker writing an English resume for a Canadian job uses `en-full` or `en-quickfix`. The prompt still handles Persian-language conversation.
 - **Industry vs academic:** an academic CV (PhD, postdoc, research, faculty) is a genuinely different document: different sections, different length, references handled differently. If you open an industry prompt with an academic posting, it will notice and point you to the academic file.
 - **Full Rewrite Journey** (~20 to 40 min) is recommended if your current resume needs substantial improvement or if you have less than 5 years of experience. It runs a 12-question discovery interview.
+- **Quick Rewrite** (~10 to 20 min) is for an industry resume that undersells you when you don't have time for the full interview: one message with a few short questions per role, answered all at once, then a full new resume. Less depth than the full journey; it is only as strong as your answers.
 - **Quick Fix Mode** (~5 to 10 min) is recommended if your industry resume is already strong and you just need targeted edits. Academic CVs are full-process only.
 - If unsure, default to Full Rewrite.
 
@@ -133,6 +137,15 @@ flowchart TD
 4. **Receive your tailored resume** plus an optional skill plan + interview prep guide.
 
 > ⚠️ **Important: use a fresh chat session** with no other system prompts or custom instructions active. Custom GPTs, Claude Projects, or Gemini Gems with their own rules will interfere with this prompt's behavior. Open a regular chat and paste this prompt as turn 1.
+
+### Or: install it as a Claude skill
+
+If you use Claude, you can install the whole system once as a **skill** instead of pasting a prompt each time. The skill holds the same rules, built from the same modules, but loads each part only when its step comes up, so even long sessions stay within the model's memory. It covers every path (full rewrite, quick rewrite, quick fix, academic CV) and both languages.
+
+- **Claude apps (web and desktop):** download `tailored-resume.zip` from the repository's latest release, turn on code execution ("Create and edit files") in Claude's settings, then add the zip in the Skills area (on current layouts: Plugins, then Add, then Upload skill). Then just ask Claude to tailor your resume.
+- **Claude Code:** copy the folder [`skills/tailored-resume/`](skills/tailored-resume/) into your personal skills folder (`~/.claude/skills/`). No restart needed.
+
+Other AI tools keep using the paste-in prompts above; they hold exactly the same rules.
 
 ## ⚠️ Before you send anything
 
@@ -274,7 +287,7 @@ Any failed check stops generation until fixed. This is the structural fix for "r
 </details>
 
 <details>
-<summary><b>🛤️ Two paths: Full Rewrite vs Quick Fix</b></summary>
+<summary><b>🛤️ Three paths: Full Rewrite, Quick Rewrite, Quick Fix</b></summary>
 <br>
 
 **Full Rewrite Journey** (20 to 40 minutes, recommended)
@@ -282,6 +295,11 @@ Any failed check stops generation until fixed. This is the structural fix for "r
 - Phase 2: 12-question discovery interview
 - Phase 3: generation with audit + template choice + summary iteration + honesty pass
 - Phase 4 (optional): post-resume coaching
+
+**Quick Rewrite** (10 to 20 minutes, when time is short)
+- Phase 1 as above
+- Phase 2: one message with a few short questions per role (what was yours, one result, the tools you used), answered all at once
+- Phase 3 as above: a full new resume, with every audit
 
 **Quick Fix Mode** (5 to 10 minutes, alternative)
 - Structured 7-section edit report on your existing resume
@@ -363,8 +381,10 @@ flowchart TD
     B --> C["Silent analysis: top keywords, evidence-quoted comparison to your resume, five-layer counter-evidence scan, skill-gap snapshot"]
     C --> D{"Choose your path"}
     D -->|"Resume needs real work"| E["Phase 2: Discovery interview, 12 adaptive questions with pushback on vague answers"]
+    D -->|"Short on time, resume undersells you"| Q["Quick Rewrite: one message of short questions per role, answered at once"]
     D -->|"Resume is already close"| F["Quick Fix: targeted edit report, same rules, no interview"]
     E --> G["Phase 3: Generation, mandatory pre-flight checklist runs first"]
+    Q --> G
     G --> H["Tailored resume, plus Honesty Audit, plus Tailoring Report"]
     F --> H
     H --> I{"Want coaching?"}

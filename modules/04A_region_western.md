@@ -75,6 +75,20 @@ Apply this module when the user has chosen Option 1 ("English resume, Western ma
 
 ---
 
+## Terms that change meaning between local market speech and English
+
+Users who work in a Persian-speaking market often describe their work with local marketing terms that mean something else in English recruiter and CRM language. Write the English term that names what was actually done; if a term could mean either, ask what was done (Module 05, check 12).
+
+| What the user may say | What it often means in their market | Write in English |
+|---|---|---|
+| «ریتارگتینگ» for SMS or email to people who signed up but never bought | Converting leads through owned channels | "lead conversion through SMS and email" or "lead nurturing" |
+| «ریتارگتینگ» for reminders to people who left before paying | Checkout or cart abandonment recovery | "checkout abandonment reminders" |
+| «ریتارگتینگ» for offers sent to past buyers | Retention, cross-sell, repeat purchase | "retention campaign", "cross-sell to past buyers" |
+| «ریتارگتینگ» for ads shown again to past visitors | Paid retargeting, the English meaning | "retargeting (paid ads)" |
+| «کمپین ۳۶۰» / «۳۶۰ درجه» | One campaign across every touchpoint | "integrated, omnichannel campaign"; avoid "360" alone, which in CRM language suggests a "360-degree customer view" (a data platform) |
+
+---
+
 ## File naming and format
 
 - **Filename:** `FirstName_LastName_Resume.docx` or `FirstName_LastName_JobTitle.docx`. Never `CV.docx` or `Resume.docx`.

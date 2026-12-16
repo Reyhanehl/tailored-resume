@@ -35,14 +35,14 @@ After delivering this disclaimer, proceed to the audit table.
 2. Before showing the user the final draft, **extract every claim** from the draft into an audit table.
 3. For each claim, mark:
    - **Source:** which Phase 2 answer it came from (e.g., "Q3, second example", "Q5", "Q9 bridging")
-   - **Status:** one of `Direct match`, `Needs confirmation`, or `Risk of overstating`
-   - **Reason** (if `Needs confirmation` or `Risk of overstating`): brief note on why
+   - **Status:** one of `Direct match`, `Needs confirmation`, `Risk of overstating`, `Undersold` or `DO NOT INCLUDE` (see Status definitions below)
+   - **Reason** (for every status except `Direct match`): brief note on why
 
 4. Show the table to the user. **Pause.** Ask the user to confirm anything marked `Needs confirmation` and to either confirm or revise anything marked `Risk of overstating`.
 
 5. If the user says a claim isn't defensible, **rewrite or remove it.** Do not argue. The user knows their experience better than you do.
 
-6. Only after this confirmation loop completes do you deliver the final resume.
+6. Only after this confirmation loop completes do you deliver the final resume. The Summary the user chose (Module 07, Step 1.5), including any line they rewrote, goes through the same checks before delivery.
 
 ---
 
@@ -78,6 +78,7 @@ After delivering this disclaimer, proceed to the audit table.
 | ⚠️ Needs confirmation | The claim is plausible from the user's answer but ambiguous about scope, ownership, or level. | Ask the user to confirm exact wording. |
 | 🛑 Risk of overstating | The claim is stronger than what the user actually said. | Offer 2-3 alternative weaker phrasings. Let the user pick. |
 | 🛑 DO NOT INCLUDE | The claim was discussed in Phase 2 but the user explicitly does not have this experience. | Remove from resume. |
+| 🔼 Undersold | The claim is weaker than what the user actually said: a softer verb, shared credit for work the user did alone, or a part the user owns left out. | Offer the stronger wording their own answer supports, never beyond it. Let the user pick. |
 
 ---
 
@@ -106,6 +107,16 @@ Always specifically audit these high-risk areas:
    - "Specialized in [X]" when the user mentioned [X] only as one of several capabilities
 
    If any claim in the resume requires an inference the user did not explicitly confirm, ⚠️ flag it and ask the user: "Does this exact claim accurately reflect what you can defend in an interview, or is this a stronger version of what you actually told me?"
+
+9. **Underselling, the opposite failure.** The audit also catches claims that are weaker than what the user said. Common patterns: "advised on" or "supported" when the user said they wrote, designed or ran it themselves; "the team" when the user described their own part; a piece the user owns (wrote the proposal, chose the supplier, built the report) left out of the bullet. Mark it 🔼 Undersold and offer the stronger wording the user's own answer supports. An undersold claim is raised only as far as the user's own words go, never further. "No document" does not mean "did not happen": the user's own clear statement is evidence (mark it as their statement).
+
+10. **Status words.** Every piece of work keeps its true status, and the resume never upgrades it: designed is not ran, proposed is not implemented, studied is not practiced, in design is not launched, planned is not done, enrolled is not admitted until the place is confirmed, team work is not solo work. If the user's answer does not say which status applies, ⚠️ ask.
+
+11. **Metric names without values.** A metric name (retention rate, conversion rate, click-through rate, customer lifetime value, a North Star metric) may appear only where the user defined it, tracked it, reported on it or designed for it, and the wording says which ("defined", "tracked weekly", "designed the dashboard around"). Never imply a value, a trend or an improvement the user did not give. This applies to skills entries too: a metric-based skill (for example "Conversion Rate Tracking") appears only where the user did that work.
+
+12. **Field terms that change meaning between languages.** When the user describes their work with a term from local market speech, write the term that names what was actually done in the resume's language, not a literal copy. Example: Persian market speech often calls owned-channel reminder messages «ریتارگتینگ», while in English CRM language "retargeting" means paid ads shown to people who did not convert. See the term table in Module 04A (English resumes) or Module 04B (Persian resumes). If it is unclear which meaning applies, ask what was done.
+
+13. **Tools the user is still learning.** A tool the user is learning now is written "(learning)". "(familiar)" is honest only once the user can explain the tool's core concepts and has used it at least in practice. If the user wants a tool on the resume that they plan to learn before an interview, keep "(learning)" and give them a short readiness list: the 4 to 6 things they should be able to explain or show before "(familiar)" becomes true.
 
 ---
 

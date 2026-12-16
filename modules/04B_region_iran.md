@@ -94,6 +94,8 @@ Iranian professional culture values **modesty and collective framing**. This aff
 
 **Rule:** keep all numbers and scope details. Soften the **ownership claim** only. The reader still needs to see what was achieved.
 
+**Modest, never false:** humility changes the tone, not the facts. Work the user did alone stays theirs: write it with modest noun-form wording («طراحی و نگارش پیام‌ها»، «راه‌اندازی پروژه با هدایت من») rather than a «در کنار تیم» that suggests others did it. Module 05's underselling check still applies.
+
 For a resume that will be reviewed by an Iranian recruiter but written in English (Option 2 in the language menu), apply this humility calibration in English too, use "Contributed to," "Led alongside," "Co-led with team," instead of pure "I drove / I delivered" framings, but only when the role was genuinely collaborative.
 
 ---
@@ -151,6 +153,18 @@ The humility calibration above already covers softening single-handed credit. Th
 If solo ownership is genuinely important to the application (e.g., demonstrating end-to-end capability for a small-company role), raise it in the cover letter or interview, not the resume.
 
 ---
+
+### Market terms that hide what was done
+
+Persian market speech uses some marketing terms loosely. A recruiter with an English CRM background reads them in their narrow English sense, so in a Persian resume too, write what was actually done; if a term could mean either, ask (Module 05, check 12).
+
+| What the user may say | What it often means | Write instead |
+|---|---|---|
+| «ریتارگتینگ» for messages to signed-up leads who never bought | Lead conversion through owned channels | «تبدیل لیدها با پیامک و ایمیل» |
+| «ریتارگتینگ» for reminders to people who left before paying | Checkout abandonment recovery | «پیام یادآوری پرداخت برای سبدهای رهاشده» |
+| «ریتارگتینگ» for offers to past buyers | Retention and cross-sell | «پیشنهاد محصول مرتبط به خریداران قبلی (فروش مکمل)» |
+| «ریتارگتینگ» for ads shown again to past visitors | Paid retargeting | «تبلیغات retargeting» |
+| «کمپین ۳۶۰» | One campaign across every touchpoint | «کمپین یکپارچه‌ی omnichannel در همه‌ی نقاط تماس» |
 
 ## Natural Persian prose - avoiding AI-translation feel
 

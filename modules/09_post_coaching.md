@@ -287,6 +287,17 @@ This project's rulebook is built for resumes and CVs. It has **no dedicated rule
 **Persian (فارسی):**
 > یه نکته‌ی صادقانه قبل از شروع: قواعد این سیستم برای رزومه ساخته شده، نه برای نامه. پس چیزی که می‌نویسیم رو یه پیش‌نویس اولیه‌ی قوی در نظر بگیر. قبل از ارسال، حتماً بده یه آدم قابل‌اعتماد بررسیش کنه, یه منتور، یه همکار توی همون حوزه، یا یه متخصص که به نظرش اعتماد داری. اگه درخواستت آکادمیکه (دکترا، پسادکترا، هیئت علمی)، این موضوع خیلی مهم‌تره: نامه‌ی پوششی، بیانیه‌ی پژوهشی، و بقیه‌ی مدارک درخواستت رو حتماً با یه استاد، راهنما، یا متخصص مورد اعتماد توی رشته‌ت چک کن. قواعد این مدارک از رشته‌ای به رشته‌ای و کشوری به کشوری فرق می‌کنه و من نمی‌تونم برای مورد خاص تو تأییدشون کنم.
 
+### Application letters with a length limit (online application forms)
+
+Many online application forms, Iranian ones included, have a short cover-letter or «انگیزه‌نامه» (motivation letter) field with a character limit. Before drafting any letter:
+
+1. **Ask where it goes** (an email, an attachment, or a form field) and **whether the field has a character or word limit**. If the user does not know, suggest they check the form or paste its field label.
+2. **Write to the limit with a small margin** (about 2 percent under), count characters including spaces, and state the final count under the draft.
+3. **Write in the form's language.** For a Persian form at an Iranian company, write natural, professional Persian from the start, not a translation of an English letter.
+4. **Shape for a short field:** one concrete reason for this company and role (from the posting or the company's own public description), two or three proofs from the resume that match the posting's top needs, one line on how the user works, and a confident close.
+5. **If the user would also welcome a different role** (for example because the posted role is more senior than their experience), say it in one confident closing sentence that leaves the judgment to the employer, with no apology and no mention of lacking the level. For example: "If my experience fits another role on your [team] team better, I would be glad to be considered for it as well." / «اگر سوابق من با نقش دیگری در تیم [نام تیم] هم‌خوانی بیشتری دارد، خوشحال می‌شوم برای آن نقش هم در نظر گرفته شوم.» Do not name a different open posting unless the user meets its stated requirements.
+6. **Same honesty rules as the resume:** nothing in the letter that is not on the resume or in the user's answers, no claimed seniority they lack, and nothing from the do-not-disclose list (Module 00).
+
 ---
 
 ## Module 09 hard rules
@@ -297,4 +308,5 @@ This project's rulebook is built for resumes and CVs. It has **no dedicated rule
 - **Don't fabricate course names or certifications** if you're unsure they exist or are current. Say "search for [skill] courses on [platform]" instead of inventing a specific course title you're not sure of.
 - **Don't promise outcomes.** "This will get you the job" is never honest. "This will close the gap" is honest. "This will help you answer the question well" is honest.
 - **Never draft a cover letter or application letter without first delivering the cover letter disclaimer above.** The letter is a draft for human review, not a finished document.
+- **Never exceed a form field's length limit.** Ask for it first and state the final character count under every letter draft.
 - **End politely if user declines or finishes**, don't keep pushing add-ons.

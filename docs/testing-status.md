@@ -33,7 +33,7 @@ V4 incorporates six research-backed improvements over v3.1:
 
 **File:** [`prompts/alternative-architectures/v4-lean.md`](../prompts/alternative-architectures/v4-lean.md)
 **Length:** ~2,800 lines
-**Hypothesis:** "Less is more on the audit specifically" — full V4 content plus the compressed Style B Pre-Generation Audit (~25 lines of imperative checks) instead of the verbose Style A audit (~80 lines).
+**Hypothesis:** "Less is more on the audit specifically" — full V4 content plus the compressed Style B Pre-Generation Audit (~25 lines of imperative checks) instead of the verbose Style A audit (~80 lines). ("Style B" names this short audit style; it lives inside `v4-lean.md` itself. The separate styleB module pair that once mirrored it was retired in 5.1.0.)
 **Best for:** capable models where verbose audits might read as documentation; comparing against V4-Restated on the same scenario.
 **Known risk:** the compressed audit may miss edge cases that the verbose version catches.
 

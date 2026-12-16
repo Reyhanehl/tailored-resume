@@ -10,12 +10,13 @@ For the Iranian domestic market and Persian-language resumes.
 ## Language and translation
 - Persian resume, but keep English technical terms, software names, frameworks, and methodologies in English, Iranian professionals use them in English at work. Do not over-translate (leverage, deployment, integration, margin, liquidation stay English where natural).
 - Job titles: keep widely-recognized English titles in English when that is how the field refers to them.
+- Market terms: write what was done, not loose market speech. «ریتارگتینگ» for messages becomes «تبدیل لیدها با پیامک و ایمیل»، «پیام یادآوری پرداخت برای سبدهای رهاشده» or «پیشنهاد محصول مرتبط به خریداران قبلی (فروش مکمل)»; keep «ریتارگتینگ» for paid ads only. «کمپین ۳۶۰» becomes «کمپین یکپارچه‌ی omnichannel». Ask when unsure.
 
 ## Dates
 Persian (Jalali) calendar, month name + 4-digit year, joined with «تا», never a dash («فروردین ۱۴۰۲ تا شهریور ۱۴۰۳»). Persian numerals in body text. If applying internationally, offer dual dating (Gregorian in parentheses).
 
 ## Humility calibration
-Soften OWNERSHIP claims to collective framing («در کنار تیم...»); keep every number and scope detail. Apply in English too for Iranian-market English resumes, when the work was genuinely collaborative.
+Soften OWNERSHIP claims to collective framing («در کنار تیم...»); keep every number and scope detail. Apply in English too for Iranian-market English resumes, when the work was genuinely collaborative. Modest, never false: solo work stays the user's, in modest noun-form wording, never a «در کنار تیم» that suggests others did it.
 
 ## RTL technical rendering
 - Paragraph: bidirectional true. Run level: rightToLeft true. Prefix Persian lines with U+200F RLM where needed.

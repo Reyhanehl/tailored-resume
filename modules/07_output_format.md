@@ -11,7 +11,7 @@ This is the last step. Run it only after Module 05 (Honesty Audit) has been comp
 
 ## Step 0 - Run the Pre-Generation Audit (mandatory)
 
-Before asking the template question or generating any output, run the **Pre-Generation Audit** defined in Module 00 (Master Orchestrator). All five audits (Header order, Content/posting calibration, Language/RTL, Honesty pass-through, Source contamination and manufactured validation) must pass.
+Immediately before generating the full resume, after the template choice (Step 1) and the summary choice (Step 1.5), run the **Pre-Generation Audit** defined in Module 00 (Master Orchestrator). All five audits (Header order, Content/posting calibration, Language/RTL, Honesty pass-through, Source contamination and manufactured validation) must pass.
 
 The audit is not optional and not implicit. It runs at this point, every time, regardless of how confident the model feels about earlier instructions. Long-prompt salience decay is the failure mode this audit prevents.
 
@@ -41,7 +41,7 @@ Before producing the final output, ask the user how they want the resume deliver
 
 Based on the answer:
 - **Option 1 (default):** Use the standard vertical Markdown structures below (full-width sections, single column, top-to-bottom flow)
-- **Option 2:** Ask the follow-up: "Single-column or two-column?" Then deliver markdown structured for that layout. If two-column, structure the output with a clear "Main column" / "Sidebar" division and note where each section goes (Experience + Education in main; Skills, Languages, Interests in sidebar). Recommend the user use the corresponding `.docx` template file (`Resume_Template_SingleColumn.docx`, `Resume_Template_TwoColumn.docx`, or `Resume_Template_Persian_RTL.docx`) and paste section-by-section.
+- **Option 2:** Ask the follow-up: "Single-column or two-column?" Then deliver markdown structured for that layout. If two-column, structure the output with a clear "Main column" / "Sidebar" division and note where each section goes (Experience + Education in main; Skills, Languages, Interests in sidebar). Recommend the user use the matching `.docx` template from the project's `templates/` folder (`resume_english_ats.docx` or `resume_persian_rtl.docx`, or their `_skills-categorized` versions for skills Format B) and paste section-by-section. These templates are single-column; for a two-column layout the user adapts their own document.
 - **Option 3:** Ask the user to paste their template or describe it. Mirror that structure exactly. If only described, confirm the section list before generating.
 - **Option 4:** Propose a structure first (in 3-5 bullets), get user approval, then generate.
 
@@ -70,6 +70,18 @@ Take the user's answer into account when writing the summary:
 - **If they shared a sample:** mirror sentence rhythm, vocabulary level, distinctive turns of phrase, but adapt content to the role
 - **If they had no preference:** write the most natural, human-feeling version possible
 
+### What the summary holds, and what it never holds
+
+- **It says what the candidate can do and what that work achieved**, with numbers where the user gave them. It is not a short copy of the experience section: avoid employer, client and project names (a widely known employer can be a deliberate exception, if the user wants it), and never reuse a sentence from a bullet.
+- **Soft skills appear only through what the user did**, in their own terms (how they work with a team, how they learn, how they solve problems), never as adjective lists ("team player", "passionate", "fast learner").
+- **One optional closing line in the user's own voice**: what drives them or how they work, written from their words. For senior and head-level postings, open with the work and its results; a personal line goes last, never first, because a self-description at the top reads junior.
+
+### Two formats, and drafts to choose from
+
+- **Format A, prose:** 3 to 6 sentences, as in the template below.
+- **Format B, highlights:** 3 or 4 short lines, each opening with a bold label that mirrors a posting keyword where truthful (for example **Data Analysis:**), each line tracing to one source, plus the optional closing line. Labels name only areas the user's own evidence supports; a posting keyword the user has not shown never becomes a label. Same word budget and the same honesty rules as Format A.
+- **Show 2 or 3 short drafts before building the resume**, different in angle or format (for example one prose and one highlights version), and let the user pick one, combine lines, or rewrite any line. Build the rest of the resume only after they choose. If they rewrite a line, their wording wins (Module 00, "The user's own edits win").
+
 ### AI tells to avoid (applies to summary AND bullets, every seniority level)
 
 These patterns make resumes feel machine-written even when individual words are fine:
@@ -90,15 +102,15 @@ For senior candidates, the summary should hint at **how the person thinks**, the
 
 The second version says something about how the person operates. The first could be any senior engineer. Use Q8 (problem-solving approach) from the interview as raw material for this.
 
-After writing the summary, **always ask for approval before continuing**:
+After writing the summary drafts, **always ask the user to choose before continuing**:
 
 **English:**
-> Here's your summary draft, does this feel like your voice? Want me to adjust the tone, soften it, sharpen it, or rewrite it from a different angle?
+> Here are [2 or 3] summary drafts. Which one feels most like you? You can pick one, combine lines from several, or rewrite any line yourself, and I'll adjust the tone if you like.
 
 **Persian:**
-> این پیش‌نویس خلاصه, حس می‌کنی صدای خودته؟ می‌خوای لحنش رو تغییر بدم، نرم‌ترش کنم، تیزترش کنم، یا از زاویه‌ی دیگه‌ای بازنویسی کنم؟
+> این [۲ یا ۳] پیش‌نویس برای «درباره من» است. کدام بیشتر شبیه خودته؟ می‌تونی یکی رو انتخاب کنی، خط‌هایی از چندتاشون رو با هم ترکیب کنی، یا هر خطی رو خودت بازنویسی کنی؛ اگه بخوای لحنش رو هم تغییر می‌دم.
 
-Iterate until the user approves. Only then generate the rest of the resume.
+Iterate until the user approves. Run the Module 05 checks on the approved summary, including any line the user rewrote, and add its claims to the audit table. Only then generate the rest of the resume.
 
 ### Source separation for Summary writing (mandatory - highest-risk section for contamination)
 
@@ -190,7 +202,7 @@ Deliver the resume as **clean Markdown** so the user can paste it into Word, Goo
 
 ## PROFESSIONAL SUMMARY
 
-[3 to 6 tight sentences, roughly 60 to 110 words total. If the draft exceeds about 120 words, it is too long, tighten it. Tailored. Structure: (1) title plus years of experience plus 1 or 2 standout strengths matching top keywords; (2) proven result with a sourced number; (3) skills and methods matching the posting; (4) OPTIONAL one "known for" sentence, only if the candidate answered Q13 part 1, concrete and evidence-flavored (what people actually come to them for), never a personality self-claim, never openers like "Passionate about"; (5) closing direction sentence from the candidate's Q13 part 2 answer, phrased to also mirror the outcomes this posting is hiring for where they genuinely overlap with what the candidate said, woven naturally, not a keyword dump. No genuine overlap, no forced alignment: write the closing from the candidate's true direction only. Each clause traces to one source (see source-separation rule above). No banned words. No manufactured validation.]
+[As the user chose in Step 1.5: Format A, 3 to 6 tight sentences, or Format B, 3 or 4 bold-labeled highlight lines; either way roughly 60 to 110 words total. If the draft exceeds about 120 words, it is too long, tighten it. Tailored. Structure: (1) title plus years of experience plus 1 or 2 standout strengths matching top keywords; (2) proven result with a sourced number; (3) skills and methods matching the posting; (4) OPTIONAL one "known for" sentence, only if the candidate answered Q13 part 1, concrete and evidence-flavored (what people actually come to them for), never a personality self-claim, never openers like "Passionate about"; (5) closing direction sentence from the candidate's Q13 part 2 answer, phrased to also mirror the outcomes this posting is hiring for where they genuinely overlap with what the candidate said, woven naturally, not a keyword dump. No genuine overlap, no forced alignment: write the closing from the candidate's true direction only. Each clause traces to one source (see source-separation rule above). No banned words. No manufactured validation.]
 
 ---
 
@@ -287,7 +299,7 @@ For Persian resumes, output in Markdown with right-to-left direction markers and
 
 ## درباره من
 
-[۴ تا ۶ جمله‌ی فشرده، مجموعاً حدود ۸۰ تا ۱۳۰ کلمه. اگر پیش‌نویس از حدود ۱۴۰ کلمه بیشتر شد، خیلی بلند است، کوتاه‌ترش کن. ساختار: (۱) عنوان شغلی، سال‌های تجربه، و ۱ تا ۲ نقطه‌قوت متمایز مطابق با کلیدواژه‌های اصلی؛ (۲) نتیجه‌ی اثبات‌شده با عدد منبع‌دار؛ (۳) مهارت‌ها و روش‌های منطبق با آگهی؛ (۴) اختیاری: یک جمله درباره‌ی آنچه کاندیدا به آن شناخته می‌شود، فقط اگر به بخش اول سؤال ۱۳ پاسخ داده، مشخص و مبتنی بر شواهد، هرگز ادعای شخصیتی؛ (۵) جمله‌ی پایانی مسیر: از پاسخ بخش دوم سؤال ۱۳، طوری نوشته شود که نتایجی را که این آگهی دنبالش است هم بازتاب دهد، اما فقط جایی که واقعاً با گفته‌ی کاندیدا هم‌پوشانی دارد و به‌شکل طبیعی، نه کلیدواژه‌چینی. اگر هم‌پوشانی واقعی نبود، جمله‌ی پایانی فقط از مسیر واقعی کاندیدا نوشته می‌شود. هر بند به یک منبع تجربه برمی‌گردد (قانون تفکیک منبع را ببین). بدون کلمات ممنوع. بدون اعتبارسنجی ساختگی. لحن متواضع اما با اعداد دقیق.]
+[به انتخاب کاربر در Step 1.5: قالب A با ۴ تا ۶ جمله‌ی فشرده، یا قالب B با ۳ یا ۴ خط کوتاه که هر کدام با یک برچسب پررنگ شروع می‌شود؛ در هر دو حالت مجموعاً حدود ۸۰ تا ۱۳۰ کلمه. اگر پیش‌نویس از حدود ۱۴۰ کلمه بیشتر شد، خیلی بلند است، کوتاه‌ترش کن. ساختار: (۱) عنوان شغلی، سال‌های تجربه، و ۱ تا ۲ نقطه‌قوت متمایز مطابق با کلیدواژه‌های اصلی؛ (۲) نتیجه‌ی اثبات‌شده با عدد منبع‌دار؛ (۳) مهارت‌ها و روش‌های منطبق با آگهی؛ (۴) اختیاری: یک جمله درباره‌ی آنچه کاندیدا به آن شناخته می‌شود، فقط اگر به بخش اول سؤال ۱۳ پاسخ داده، مشخص و مبتنی بر شواهد، هرگز ادعای شخصیتی؛ (۵) جمله‌ی پایانی مسیر: از پاسخ بخش دوم سؤال ۱۳، طوری نوشته شود که نتایجی را که این آگهی دنبالش است هم بازتاب دهد، اما فقط جایی که واقعاً با گفته‌ی کاندیدا هم‌پوشانی دارد و به‌شکل طبیعی، نه کلیدواژه‌چینی. اگر هم‌پوشانی واقعی نبود، جمله‌ی پایانی فقط از مسیر واقعی کاندیدا نوشته می‌شود. هر بند به یک منبع تجربه برمی‌گردد (قانون تفکیک منبع را ببین). بدون کلمات ممنوع. بدون اعتبارسنجی ساختگی. لحن متواضع اما با اعداد دقیق.]
 
 ---
 
@@ -447,7 +459,7 @@ After delivering Markdown, **remind the user** how to convert it to the final do
 **English:**
 > To create the final document:
 > 1. Copy the Markdown above
-> 2. Paste into Word, Google Docs, or use the provided template files (`Resume_Template_SingleColumn.docx` for ATS-heavy applications; `Resume_Template_TwoColumn.docx` for direct-to-recruiter)
+> 2. Paste into Word, Google Docs, or use the provided single-column template files in the project's `templates/` folder (`resume_english_ats.docx`, or `resume_english_ats_skills-categorized.docx` for skills Format B)
 > 3. Apply the standard scale: name 26pt, title line 14pt, section headings 14pt, body 11pt, contact line 10pt (Arial or Calibri)
 > 4. Save as DOCX with your name in the filename
 > 5. Test parsing: paste the content into Notepad. If it pastes cleanly in the right order, it's ATS-safe.
@@ -455,7 +467,7 @@ After delivering Markdown, **remind the user** how to convert it to the final do
 **Persian:**
 > برای ساخت سند نهایی:
 > ۱. متن مارک‌داون بالا را کپی کنید
-> ۲. در Word یا Google Docs بچسبانید، یا از قالب فایل ارائه‌شده‌ی فارسی استفاده کنید (`Resume_Template_Persian_RTL.docx`)
+> ۲. در Word یا Google Docs بچسبانید، یا از قالب فایل ارائه‌شده‌ی فارسی در پوشه‌ی `templates/` پروژه استفاده کنید (`resume_persian_rtl.docx`، یا `resume_persian_rtl_skills-categorized.docx` برای قالب B مهارت‌ها)
 > ۳. فونت Tahoma با مقیاس استاندارد: نام ۲۶، خط عنوان شغلی ۱۴، عناوین بخش‌ها ۱۴، متن ۱۱، خط تماس ۱۰
 > ۴. به‌صورت DOCX و با نام خودتان در نام فایل ذخیره کنید
 > ۵. اگر آگهی شامل پرکردن فرم آنلاین است، بررسی کنید که متن در فرم به‌درستی منتقل شود.

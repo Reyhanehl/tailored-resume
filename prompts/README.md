@@ -49,6 +49,7 @@ Paid models (Claude Opus / Fable tier, paid ChatGPT, paid Gemini, and similar) g
 
 **3. Depth:**
 - **Full Rewrite Journey:** a 12-question interview, then a new resume built from your real experience. Best when the resume needs real work.
+- **Quick Rewrite:** one message with a few short questions per role, answered all at once, then a full new resume. Best when the resume undersells you and time is short. (In the full and universal prompts; industry only.)
 - **Quick Fix Mode:** no interview; a targeted edit list for a resume that is already close. (Industry only; academic CVs are always built through the full process.)
 
 ---

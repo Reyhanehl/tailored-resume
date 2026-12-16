@@ -27,11 +27,12 @@ Priority when too long: cut padding -> remove unverifiable self-evaluation -> sp
 
 ## Universal bullet rules
 1. Start with an action verb (no "Responsible for", no "Duties included").
-2. Include a number where possible; else scope (team size, frequency, reach).
+2. Include a number where possible; else scope (team size, frequency, reach). A metric name without a value only where the user defined, tracked or designed for it, saying which.
 3. Mirror posting keywords where the user genuinely has the skill.
 4. No banned words.
 5. One accomplishment per bullet; do not stack three, do not split one.
-6. Past tense for past roles, present tense for current role.
+6. Tense follows each piece of work's status: finished work past tense in every role (current role included); ongoing work present; planned work future or progressive, only if the user confirmed the plan.
+7. AI-assisted work is the user's work: write "built / created / designed", adding "through AI-assisted development" (Persian «به کمک هوش مصنوعی») where the method matters; never "only directed" or "prompted"; never claim hand-written code they did not write.
 
 ## Storytelling at every level
 Junior bullets show small-scope thinking; senior bullets show strategic approach. Surface the user's actual judgment and concrete moments from interview Q3/Q6/Q7/Q8, not generic claims.

@@ -1,6 +1,6 @@
 # Modules
 
-This folder contains the 16 modular components of the master prompts. Each full module is self-contained and opens with a short YAML header (a `name` and a `description` field), the same kind of header Agent Skills use. They are flat numbered files, not packaged skills: a real skill is a folder of its own with a `SKILL.md` file inside, so to install a module as a skill, give it its own folder and name the file `SKILL.md`. The compressed twins in `compressed/` carry no header. The modules are suitable for use in:
+This folder contains the 14 modular components of the master prompts. Each full module is self-contained and opens with a short YAML header (a `name` and a `description` field), the same kind of header Agent Skills use. They are flat numbered files, not packaged skills. The whole system is also built as one ready skill folder, [`../skills/tailored-resume/`](../skills/tailored-resume/), generated from these modules by `build.py`; install that instead of hand-packaging modules. The compressed twins in `compressed/` carry no header. The modules are suitable for use in:
 
 - Claude Projects (as project knowledge files)
 - ChatGPT Custom GPTs (as instruction files)
@@ -40,20 +40,12 @@ If you want a single-file version to paste into a regular chat, use [`../prompts
 | `01_academic_interview.md` | Academic discovery interview: research interests, methods, publications, teaching, fit |
 | `07_academic_output.md` | Academic CV output: conditional sections, academic length norm, referees carve-out |
 
-**Style B pair.** Alternative-style references kept for comparison; they appear in **no** build recipe and are not part of any prompt.
-
-| File | Purpose |
-|---|---|
-| `00_master_orchestrator_styleB.md` | Alternative-style orchestrator (reference only) |
-| `07_output_format_styleB.md` | Alternative-style output format (reference only) |
-
 ## How to use as a Claude Project
 
 1. Create a new Claude Project
 2. Upload the modules matching your path as project knowledge; the build recipes in [`../build.py`](../build.py) show which modules each prompt uses (`python build.py --list`)
-3. **Exclude the two `_styleB` files.** They are alternative-style references, not part of any recipe, and uploading both orchestrators would give the Project two conflicting instruction sets
-4. Include the academic pair only for academic CVs (it replaces the industry interview and output modules)
-5. The Project will route to relevant modules based on the conversation phase
+3. Include the academic pair only for academic CVs (it replaces the industry interview and output modules)
+4. The Project will route to relevant modules based on the conversation phase
 
 ## How to use as a ChatGPT Custom GPT
 
