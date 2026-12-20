@@ -95,21 +95,27 @@ flowchart TD
 
 > ⚠️ **Important: use a fresh chat session** with no other system prompts or custom instructions active. Claude Projects, ChatGPT Projects, Gemini skills or similar features of other tools, with their own rules, will interfere with this prompt's behavior. Open a regular chat and paste this prompt as turn 1.
 
-### Or: install it as a skill (Claude, ChatGPT, Gemini, Copilot and others)
+### Or: install it as a skill
 
-Many AI tools now load skills in the same open format (a folder with a `SKILL.md` file, see [agentskills.io](https://agentskills.io)). You can install the whole system once as a **skill** instead of pasting a prompt each time. The skill holds the same rules, built from the same modules, but loads each part only when its step comes up, so even long sessions stay within the model's memory. It covers every path (full rewrite, quick rewrite, quick fix, academic CV) and both languages.
+The skill holds the same rules as the prompts, but loads each part only when its step comes up, so long sessions stay within the model's memory. It works in any AI tool that reads skills ([agentskills.io](https://agentskills.io)); so far it has been tested only in Claude.
 
-Each release has one zip, `tailored-resume.zip`: the skill folder with the Word templates.
+- **Chat apps (Claude, ChatGPT):** download `tailored-resume.zip` from the [latest release](https://github.com/Reyhanehl/tailored-resume/releases/latest) and upload it in the app's Skills settings ([Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)).
+- **Coding agents (Claude Code, Codex, Gemini CLI, Copilot and others):** tell your agent *"Install the skill from https://github.com/Reyhanehl/tailored-resume"*, or run `npx skills add Reyhanehl/tailored-resume`.
 
-- **Claude apps (web and desktop):** turn on code execution ("Create and edit files") in settings, then upload `tailored-resume.zip` in the Skills area (on current layouts: Plugins, then Add, then Upload plugin; older layouts: Customize, Skills, +, Upload a skill).
-- **Claude Code:** copy [`skills/tailored-resume/`](skills/tailored-resume/) into `~/.claude/skills/`.
+<details>
+<summary>Step by step for each tool</summary>
+
+- **Claude apps (web and desktop):** turn on code execution ("Create and edit files") in settings, then upload `tailored-resume.zip` (current layout: Plugins, then Add, then Upload plugin; older layout: Customize, Skills, +, Upload a skill).
 - **ChatGPT:** upload `tailored-resume.zip` under Plugins, then Skills, then Add (Business, Enterprise, Healthcare and Edu plans).
+- **Gemini app:** upload `tailored-resume.zip` in the Mac app.
+- **Claude Code:** copy [`skills/tailored-resume/`](skills/tailored-resume/) into `~/.claude/skills/`.
 - **Codex:** copy the folder into `~/.agents/skills/` (or `.agents/skills/` in a project).
-- **Gemini app:** upload `tailored-resume.zip` in the Mac app; Gemini accepts text and Word files in a skill.
 - **Gemini CLI:** copy the folder into `~/.gemini/skills/`.
-- **GitHub Copilot (VS Code, CLI and others):** copy the folder into `~/.copilot/skills/` (or `.github/skills/` in a project).
+- **GitHub Copilot:** copy the folder into `~/.copilot/skills/` (or `.github/skills/` in a project).
 
-> ⚠️ **Only Claude has been tested.** The steps for the other tools come from each tool's official documentation (checked on 2026-12-21), not from a real test. If a step does not work for you, please [open an issue](https://github.com/Reyhanehl/tailored-resume/issues).
+The steps for tools other than Claude come from each tool's official documentation (checked on 2026-12-21), not from a real test. If one does not work for you, please [open an issue](https://github.com/Reyhanehl/tailored-resume/issues).
+
+</details>
 
 Any other AI tool can use the paste-in prompts above; they hold exactly the same rules.
 

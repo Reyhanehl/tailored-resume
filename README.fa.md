@@ -97,21 +97,27 @@ flowchart TD
 
 > ⚠️ **مهم: حتماً یه چت تازه و خالی باز کن**، بدون هیچ system prompt یا دستور سفارشی فعال. Claude Project، ChatGPT Project، Gemini skill یا قابلیت‌های مشابه ابزارهای دیگه که قاعده‌های خودشون رو دارن، با رفتار این پرامپت تداخل می‌کنن. یه چت معمولی باز کن و این پرامپت رو به‌عنوان پیام اول بفرست.
 
-### یا: به‌شکل skill نصبش کن (Claude، ChatGPT، Gemini، Copilot و بقیه)
+### یا: به‌شکل skill نصبش کن
 
-خیلی از ابزارهای هوش مصنوعی حالا skillها رو با یه قالب باز و مشترک می‌خونن (یه پوشه با فایل `SKILL.md`، [agentskills.io](https://agentskills.io)). می‌تونی کل سیستم رو یه بار به‌شکل **skill** نصب کنی و دیگه لازم نباشه هر بار پرامپت رو پیست کنی. skill همون قاعده‌ها رو داره و هر بخش رو فقط وقتی لازمه بارگذاری می‌کنه، پس جلسه‌های طولانی هم از حافظه‌ی مدل بیرون نمی‌زنن. همه‌ی مسیرها و هر دو زبان رو پوشش می‌ده.
+skill همون قاعده‌های پرامپت‌ها رو داره، ولی هر بخش رو فقط وقتی لازمه بارگذاری می‌کنه، پس جلسه‌های طولانی هم از حافظه‌ی مدل بیرون نمی‌زنن. توی هر ابزار هوش مصنوعی که skill می‌خونه کار می‌کنه ([agentskills.io](https://agentskills.io))، ولی تا حالا فقط روی Claude تست شده.
 
-هر release یه فایل zip داره، `tailored-resume.zip`: پوشه‌ی skill همراه قالب‌های Word.
+- **اپ‌های چت (Claude، ChatGPT):** فایل `tailored-resume.zip` رو از [آخرین release](https://github.com/Reyhanehl/tailored-resume/releases/latest) دانلود کن و توی بخش Skills تنظیمات اپ آپلودش کن ([راهنمای Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)، [راهنمای ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)).
+- **ایجنت‌های کدنویسی (Claude Code، Codex، Gemini CLI، Copilot و بقیه):** به ایجنتت بگو *«skill رو از https://github.com/Reyhanehl/tailored-resume نصب کن»*، یا این دستور رو اجرا کن: `npx skills add Reyhanehl/tailored-resume`.
 
-- **اپ‌های Claude (وب و دسکتاپ):** اجرای کد («Create and edit files») رو توی تنظیمات روشن کن، بعد `tailored-resume.zip` رو توی بخش Skills آپلود کن (در ظاهر فعلی: Plugins، بعد Add، بعد Upload plugin؛ در ظاهر قدیمی: Customize، Skills، +، Upload a skill).
-- **Claude Code:** پوشه‌ی [`skills/tailored-resume/`](skills/tailored-resume/) رو توی `~/.claude/skills/` کپی کن.
+<details>
+<summary>قدم‌به‌قدم برای هر ابزار</summary>
+
+- **اپ‌های Claude (وب و دسکتاپ):** اجرای کد («Create and edit files») رو توی تنظیمات روشن کن، بعد `tailored-resume.zip` رو آپلود کن (در ظاهر فعلی: Plugins، بعد Add، بعد Upload plugin؛ در ظاهر قدیمی: Customize، Skills، +، Upload a skill).
 - **ChatGPT:** `tailored-resume.zip` رو از Plugins، بعد Skills، بعد Add آپلود کن (فقط پلن‌های Business، Enterprise، Healthcare و Edu).
+- **اپ Gemini:** `tailored-resume.zip` رو توی اپ مک آپلود کن.
+- **Claude Code:** پوشه‌ی [`skills/tailored-resume/`](skills/tailored-resume/) رو توی `~/.claude/skills/` کپی کن.
 - **Codex:** پوشه رو توی `~/.agents/skills/` (یا `.agents/skills/` داخل پروژه) کپی کن.
-- **اپ Gemini:** `tailored-resume.zip` رو توی اپ مک آپلود کن؛ Gemini فایل متنی و Word رو توی skill قبول می‌کنه.
 - **Gemini CLI:** پوشه رو توی `~/.gemini/skills/` کپی کن.
-- **GitHub Copilot (VS Code، CLI و بقیه):** پوشه رو توی `~/.copilot/skills/` (یا `.github/skills/` داخل پروژه) کپی کن.
+- **GitHub Copilot:** پوشه رو توی `~/.copilot/skills/` (یا `.github/skills/` داخل پروژه) کپی کن.
 
-> ⚠️ **فقط روی Claude تست شده.** مراحل بقیه‌ی ابزارها از مستندات رسمی خودشون اومده (بررسی‌شده در ۳۰ آذر ۱۴۰۵)، نه از تست واقعی. اگه یه مرحله برات کار نکرد، لطفاً یه [issue](https://github.com/Reyhanehl/tailored-resume/issues) باز کن.
+مراحل ابزارهای غیر از Claude از مستندات رسمی خودشون اومده (بررسی‌شده در ۳۰ آذر ۱۴۰۵)، نه از تست واقعی. اگه یه مرحله برات کار نکرد، لطفاً یه [issue](https://github.com/Reyhanehl/tailored-resume/issues) باز کن.
+
+</details>
 
 بقیه‌ی ابزارها می‌تونن از پرامپت‌های بالا استفاده کنن؛ دقیقاً همون قاعده‌ها رو دارن.
 
