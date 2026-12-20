@@ -14,9 +14,7 @@ This project improves through real usage. The single most useful thing you can d
 
 1. Use the prompt on a real or representative job posting
 2. Note any failure modes (skipped steps, wrong outputs, awkward phrasing, regional missteps)
-3. Share what you found, through either channel:
-   - **Option 1 — the tester survey** (fastest): a structured 15-question form, about 5–10 minutes — [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) for English, [Porsline](https://survey.porsline.ir/s/fThG3cXG) for Persian
-   - **Option 2 — a [Test Feedback issue](.github/ISSUE_TEMPLATE/test_feedback.md)** (public and discussable on GitHub)
+3. Share what you found in a [Test Feedback issue](.github/ISSUE_TEMPLATE/test_feedback.md), public so others can see and discuss it
 4. Include: which LLM and plan, which language, which path (Full Rewrite or Quick Fix), and what specifically went wrong (or right)
 
 Don't worry about "bothering" the maintainers with feedback. Repeated independent failure reports are the cheapest, most reliable way to find structural problems.

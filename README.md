@@ -93,16 +93,25 @@ flowchart TD
 3. **When asked, paste your job posting and current resume.** Answer the discovery interview honestly and with detail (short answers produce generic resumes).
 4. **Receive your tailored resume** plus an optional skill plan + interview prep guide.
 
-> ⚠️ **Important: use a fresh chat session** with no other system prompts or custom instructions active. Custom GPTs, Claude Projects, or Gemini Gems with their own rules will interfere with this prompt's behavior. Open a regular chat and paste this prompt as turn 1.
+> ⚠️ **Important: use a fresh chat session** with no other system prompts or custom instructions active. Claude Projects, ChatGPT Projects, Gemini skills or similar features of other tools, with their own rules, will interfere with this prompt's behavior. Open a regular chat and paste this prompt as turn 1.
 
-### Or: install it as a Claude skill
+### Or: install it as a skill (Claude, ChatGPT, Gemini, Copilot and others)
 
-If you use Claude, you can install the whole system once as a **skill** instead of pasting a prompt each time. The skill holds the same rules, built from the same modules, but loads each part only when its step comes up, so even long sessions stay within the model's memory. It covers every path (full rewrite, quick rewrite, quick fix, academic CV) and both languages.
+Many AI tools now load skills in the same open format (a folder with a `SKILL.md` file, see [agentskills.io](https://agentskills.io)). You can install the whole system once as a **skill** instead of pasting a prompt each time. The skill holds the same rules, built from the same modules, but loads each part only when its step comes up, so even long sessions stay within the model's memory. It covers every path (full rewrite, quick rewrite, quick fix, academic CV) and both languages.
 
-- **Claude apps (web and desktop):** download `tailored-resume.zip` from the repository's latest release, turn on code execution ("Create and edit files") in Claude's settings, then add the zip in the Skills area (on current layouts: Plugins, then Add, then Upload skill). Then just ask Claude to tailor your resume.
-- **Claude Code:** copy the folder [`skills/tailored-resume/`](skills/tailored-resume/) into your personal skills folder (`~/.claude/skills/`). No restart needed.
+Each release has one zip, `tailored-resume.zip`: the skill folder with the Word templates.
 
-Other AI tools keep using the paste-in prompts above; they hold exactly the same rules.
+- **Claude apps (web and desktop):** turn on code execution ("Create and edit files") in settings, then upload `tailored-resume.zip` in the Skills area (on current layouts: Plugins, then Add, then Upload plugin; older layouts: Customize, Skills, +, Upload a skill).
+- **Claude Code:** copy [`skills/tailored-resume/`](skills/tailored-resume/) into `~/.claude/skills/`.
+- **ChatGPT:** upload `tailored-resume.zip` under Plugins, then Skills, then Add (Business, Enterprise, Healthcare and Edu plans).
+- **Codex:** copy the folder into `~/.agents/skills/` (or `.agents/skills/` in a project).
+- **Gemini app:** upload `tailored-resume.zip` in the Mac app; Gemini accepts text and Word files in a skill.
+- **Gemini CLI:** copy the folder into `~/.gemini/skills/`.
+- **GitHub Copilot (VS Code, CLI and others):** copy the folder into `~/.copilot/skills/` (or `.github/skills/` in a project).
+
+> ⚠️ **Only Claude has been tested.** The steps for the other tools come from each tool's official documentation (checked on 2026-12-21), not from a real test. If a step does not work for you, please [open an issue](https://github.com/Reyhanehl/tailored-resume/issues).
+
+Any other AI tool can use the paste-in prompts above; they hold exactly the same rules.
 
 ## ⚠️ Before you send anything
 
@@ -356,7 +365,7 @@ For the design rationale behind each phase, see [`docs/how-it-works.md`](docs/ho
 
 ## 🚧 Project status
 
-**Active development, v5.0.0.** The recommended path-specific prompts are stable and current; formal structured testing (Test 3) is the next milestone. Three alternative single-file architectures (V4-Lean / V4-Compressed / V4-Restated) are also included for users whose LLM struggles with long prompts, see [`prompts/README.md`](prompts/README.md). Current test status is in [`docs/testing-status.md`](docs/testing-status.md); what's planned next is in [`ROADMAP.md`](ROADMAP.md).
+**Active development, v5.0.0.** The recommended path-specific prompts are stable and current; formal structured testing (Test 3) is the next milestone. Current test status is in [`docs/testing-status.md`](docs/testing-status.md); what's planned next is in [`ROADMAP.md`](ROADMAP.md).
 
 **Maturity by path.** The **industry** workflows (full rewrite and quick fix, English and Persian) are the most developed and tested part of the project. The **academic** workflows (`*-academic`) are earlier-stage: built and validated primarily against a single case study, not yet refined or tested to the same depth. If you are applying academically, review the output carefully and have it checked by an advisor before you rely on it. Improving the academic path is one of the most useful ways to contribute (see below).
 
@@ -369,7 +378,7 @@ This is a personal project maintained by a small team. Issue reports, test feedb
 This project benefits enormously from real-world testing. If you used it:
 
 - ⭐ **Star the repo** if it was useful
-- 📝 **[Take the tester survey](https://forms.gle/gkgyeaaL9TxbAXBCA)** to share your test feedback: fastest channel, a structured 15-question Google Form, takes 5 to 10 minutes (Persian speakers: the [Porsline version](https://survey.porsline.ir/s/fThG3cXG); or open a [GitHub issue](.github/ISSUE_TEMPLATE/test_feedback.md))
+- 📝 **[Share how it worked for you](.github/ISSUE_TEMPLATE/test_feedback.md)**: open a Test Feedback issue with the AI tool you used, what worked and what went wrong
 - 🎓 **Help mature the academic path**: it is the least-tested part of the project. If you have run it for a real PhD/postdoc/faculty application, or you know academic-CV conventions in your field or country, please [open an issue](.github/ISSUE_TEMPLATE/bug_report.md) with what was off, [suggest a change](.github/ISSUE_TEMPLATE/feature_request.md), or send a pull request. Field-specific and country-specific input is exactly what it needs.
 - 🌍 **[Help translate to another language](CONTRIBUTING.md#translations)**: adding a language is a major contribution
 - 🐛 **[Report bugs or weird behavior](.github/ISSUE_TEMPLATE/bug_report.md)**
@@ -431,7 +440,7 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 
 برای CV آکادمیک (PhD، پست‌داک، هیئت علمی): [`prompts/master-prompt-fa-academic.md`](prompts/master-prompt-fa-academic.md). هر فایل هم یه نسخه‌ی فشرده توی [`prompts/compressed/`](prompts/compressed/) داره، برای وقتی که مدلت پرامپت بلند رو کامل نگه نمی‌داره.
 
-⚠️ **مهم:** حتماً یه چت معمولی و خالی باز کن. Custom GPT، Claude Project، یا Gemini Gem نباید فعال باشن، وگرنه با پرامپت تداخل می‌کنن.
+⚠️ **مهم:** حتماً یه چت معمولی و خالی باز کن. Claude Project، ChatGPT Project، Gemini skill یا قابلیت‌های مشابه ابزارهای دیگه نباید فعال باشن، وگرنه با پرامپت تداخل می‌کنن.
 
 برای مشارکت، گزارش باگ، یا درخواست فیچر، فایل [CONTRIBUTING.md](CONTRIBUTING.md) رو ببین. برای استفاده‌های فراتر از مجوز (کاربرد تجاری، ترجمه، یا انتشار نسخه‌های تغییریافته)، به [CONTACT.md](CONTACT.md) مراجعه کن.
 

@@ -6,7 +6,7 @@
 >
 > **Trade-off:** the full prompt has worked examples and fuller explanations that help an LLM apply the rules well. The compressed prompt is more reliable on length but gives the model less guidance. If your LLM handles the full prompt fine, prefer the full prompt. If it struggles with length, use this.
 >
-> **Paste this entire file** as your first message in a fresh chat with Claude / ChatGPT / Gemini.
+> **Paste this entire file** as your first message in a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another).
 
 ---
 

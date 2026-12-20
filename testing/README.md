@@ -6,16 +6,7 @@ This folder contains everything you need to help test the prompt and submit stru
 
 ## How to submit feedback
 
-**Primary channel: the tester survey**
-
-We collect test feedback through a structured survey — the fastest way to share your experience and the most useful data for us:
-
-- 🇬🇧 **English:** [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)
-- 🇮🇷 **Persian:** [Porsline survey](https://survey.porsline.ir/s/fThG3cXG)
-
-Either takes about 5–10 minutes after you finish testing.
-
-If you prefer GitHub (e.g., you want public discussion of a specific finding, or you can't access the forms), you can open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template covers the same essential questions.
+Open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) on GitHub: which AI tool, language and path you used, what worked and what went wrong. Remove personal details first; issues are public.
 
 ## Files in this folder
 
@@ -23,17 +14,15 @@ If you prefer GitHub (e.g., you want public discussion of a specific finding, or
 |---|---|
 | `test-protocol.md` | Step-by-step testing protocol with variety guidelines (start here) |
 | `test-3-protocol.md` | Structured Test 3 protocol: adversarial scenarios that validate Edits I–Y and Academic mode, with a per-edit scorecard |
-| `tester-survey-en.md` | English survey questions (reference copy — primary form is the Google Form) |
-| `tester-survey-fa.md` | Persian survey questions (reference copy — primary form is on Porsline) |
 
 ## How to test
 
 1. Read [`test-protocol.md`](test-protocol.md) for the recommended approach
-2. Pick a prompt from [`../prompts/`](../prompts/) — the current recommended files are the 7 path-specific and universal prompts (see the [decision guide](../prompts/README.md#quick-decision-guide)); the historical V4 variants (`v4-lean.md`, `v4-compressed.md`, `v4-restated.md`) live in [`../prompts/alternative-architectures/`](../prompts/alternative-architectures/) and are tested as a separate architecture-comparison track
+2. Pick a prompt from [`../prompts/`](../prompts/): the current recommended files are the 7 path-specific and universal prompts (see the [decision guide](../prompts/README.md#quick-decision-guide))
 3. Open a **fresh chat** with your chosen LLM (Claude, ChatGPT, Gemini or any other)
 4. Paste the prompt
 5. Run through the flow with a real or representative job posting
-6. **Take the survey** — [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) (English) or [Porsline](https://survey.porsline.ir/s/fThG3cXG) (Persian) — or open a [GitHub issue](../.github/ISSUE_TEMPLATE/test_feedback.md) if you prefer
+6. **Share what you found** in a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md)
 
 ## What we look for
 

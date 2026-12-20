@@ -8,9 +8,9 @@
 >
 > **What it does, in short:** silently extracts the posting's top keywords and compares them against your resume with quoted evidence; scans five layers of your background for transferable bridges; runs a structured discovery interview that pushes back on vague answers; then rewrites your bullets and summary in a human-sounding voice, calibrated to your seniority, language, and job market. A mandatory Pre-Generation Audit runs before any output so rules defined earlier in the prompt cannot be skipped at writing time. The header leads with your name, with the posting's target role as a smaller professional-title line beneath it.
 >
-> **How to use:** open a fresh chat with Claude, ChatGPT, or Gemini, paste this entire file as your first message, then paste your job posting and current resume when asked. Answer the interview honestly and in detail (short answers produce generic resumes).
+> **How to use:** open a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another), paste this entire file as your first message, then paste your job posting and current resume when asked. Answer the interview honestly and in detail (short answers produce generic resumes).
 >
-> **About this file:** hybrid single-file build, all modules combined for easy copy-paste. The same content also exists as separate modular files in `modules/` for Claude Projects, Custom GPTs, or Gemini Gems.
+> **About this file:** hybrid single-file build, all modules combined for easy copy-paste. The same content also exists as separate modular files in `modules/` for Claude or ChatGPT Projects and similar features.
 
 ---
 

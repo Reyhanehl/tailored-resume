@@ -3,8 +3,7 @@
 This folder contains the 14 modular components of the master prompts. Each full module is self-contained and opens with a short YAML header (a `name` and a `description` field), the same kind of header Agent Skills use. They are flat numbered files, not packaged skills. The whole system is also built as one ready skill folder, [`../skills/tailored-resume/`](../skills/tailored-resume/), generated from these modules by `build.py`; install that instead of hand-packaging modules. The compressed twins in `compressed/` carry no header. The modules are suitable for use in:
 
 - Claude Projects (as project knowledge files)
-- ChatGPT Custom GPTs (as instruction files)
-- Gemini Gems (as configuration)
+- ChatGPT Projects (as project files and instructions)
 - Any agent-aware platform that supports skill-based routing
 
 If you want a single-file version to paste into a regular chat, use [`../prompts/master-prompt.md`](../prompts/master-prompt.md) instead.
@@ -47,12 +46,8 @@ If you want a single-file version to paste into a regular chat, use [`../prompts
 3. Include the academic pair only for academic CVs (it replaces the industry interview and output modules)
 4. The Project will route to relevant modules based on the conversation phase
 
-## How to use as a ChatGPT Custom GPT
+## How to use in a ChatGPT Project (or a similar feature elsewhere)
 
-1. Create a new Custom GPT
-2. Concatenate the modules for your path into the system instructions (or paste the hybrid `master-prompt.md`)
-3. Configure as appropriate
-
-## How to use as a Gemini Gem
-
-Same as ChatGPT, paste the hybrid into the Gem's custom instructions.
+1. Create a new Project
+2. Paste the hybrid `master-prompt.md` (or the modules for your path, joined) into the project instructions, or upload them as project files
+3. Start each resume in a new chat inside the project

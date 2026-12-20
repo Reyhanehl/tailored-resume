@@ -2,7 +2,7 @@
 
 Test 3 is the first **formal, structured** test round since the V4 craft edits and Academic CV mode shipped. Unlike the general [`test-protocol.md`](test-protocol.md) (which asks testers to run a resume naturally and report what they notice), Test 3 is **adversarial by design**: each scenario below is crafted to *trigger* a specific failure mode that a specific edit was built to prevent, so we can tell whether the fix actually fires.
 
-Read [`test-protocol.md`](test-protocol.md) first for the basics (fresh chat, no Custom GPT, sanitize before sharing). This document adds the structured layer on top.
+Read [`test-protocol.md`](test-protocol.md) first for the basics (fresh chat, no project or custom instructions, sanitize before sharing). This document adds the structured layer on top.
 
 ---
 
@@ -35,12 +35,10 @@ Aim to cover every cell at least once across all testers. One tester can cover s
 | Dimension | Target coverage |
 |---|---|
 | Prompt file | Each of: `master-prompt-en-full`, `en-quickfix`, `fa-full`, `fa-quickfix`, `en-academic`, `fa-academic`. At least one `-compressed` twin on a free-tier model |
-| LLM | Claude, ChatGPT, Gemini — at least one each; at least one **free-tier** run |
+| LLM | Claude, ChatGPT, Gemini: at least one each, plus any other assistant testers use; at least one **free-tier** run |
 | Path | Full Rewrite, Quick Fix, Academic — at least one each |
 | Language | English output, Persian output, and a cross case (Persian conversation → English resume) |
 | Market / seniority | At least one Western, one Iranian; spread across entry / mid / senior |
-
-The three V4 variants (`v4-lean`, `v4-compressed`, `v4-restated`) are a **separate A/B/C track** (see §6). They are structurally synced through v5.0.0 (name-first header, Professional + Technical skills split, role intro lines, bold bullet labels), so score them on header order like any other file. What they lack is Module 10 / Background Profile and, only where a file's own status note says so, the newest fine edits. Keep their results separate from the path-specific results.
 
 ---
 
@@ -95,13 +93,13 @@ X     P / F    ____
 Y     P / F    ____
 P     P / F    ____
 Academic  P / F / n-a   ____
-M10   P / F / n-a   Background Profile offered at session end; pasting it next session offers the reuse-vs-fresh choice (n-a for V4 variants)
+M10   P / F / n-a   Background Profile offered at session end; pasting it next session offers the reuse-vs-fresh choice
 
 Was the output usable as-is? Yes / No, and why:
 Did the model hit a context/token limit? Where:
 ```
 
-Submit via the tester survey ([Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) for English, [Porsline](https://survey.porsline.ir/s/fThG3cXG) for Persian) or a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md). A quoted failing line ("the model wrote: '…'") is worth ten adjectives.
+Submit it in a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md). A quoted failing line ("the model wrote: '…'") is worth ten adjectives.
 
 ---
 
@@ -119,23 +117,13 @@ Fail conditions: a job title stacked **above** the name; the title line copying 
 
 ---
 
-## 6. V4 A/B/C convergence (separate track)
-
-The three V4 variants are still an open A/B/C question (which architecture — Lean, Compressed, Restated — best resists mid-conversation rule decay). If a tester runs a V4 variant:
-
-- Keep its scorecard **separate** from the path-specific results.
-- The V4 variants are structurally synced through v5.0.0 (name-first header, skills split, role intros, bullet labels), so **do** score them on Edit Y like any other file. What they lack is Module 10 / Background Profile and, only where a file's own status note says so, the newest fine edits (they live outside the `build.py` pipeline and are synced by hand).
-- The decision after enough data: converge on one V4 architecture, retire the other two, and fold the winner's lesson back into the path-specific prompts. See [`docs/testing-status.md`](../docs/testing-status.md).
-
----
-
-## 7. Anonymization (mandatory before any result is shared)
+## 6. Anonymization (mandatory before any result is shared)
 
 Per the project rule: label testers **Tester 1 / 2 / 3 …**, never real names. Genericize identifying companies, products, and postings (e.g. "[Target Company]", "[Product X]"). Keep job titles, seniority, and numeric accomplishments — those are what make a report useful. Never paste the model's full output if it still contains a real name, phone, or email.
 
 ---
 
-## 8. Minimal viable Test 3
+## 7. Minimal viable Test 3
 
 If only a few testers are available, prioritize in this order:
 

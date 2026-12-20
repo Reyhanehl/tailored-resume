@@ -6,7 +6,7 @@ This protocol gives you a structured way to test the prompt and produce useful f
 
 ## Before testing
 
-1. **Open a fresh chat** with your chosen LLM. Not a Custom GPT, not a Claude Project — a regular new conversation with no prior instructions.
+1. **Open a fresh chat** with your chosen LLM. Not a project (Claude or ChatGPT) and no custom instructions: a regular new conversation with no prior instructions.
 2. **Decide on your scenario:**
    - A real job application you're working on, OR
    - A representative posting from LinkedIn / Indeed / Jobinja / IranTalent
@@ -51,17 +51,9 @@ For a more demanding test, try one of these on a separate clean chat:
 
 ## After testing
 
-### Fill out the survey
-
-The primary way to submit feedback is the tester survey — fastest channel, structured data, takes 5–10 minutes: the **[Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)** for English, or the **[Porsline survey](https://survey.porsline.ir/s/fThG3cXG)** for Persian.
-
-If you'd prefer to submit via GitHub (e.g., you want a finding to be publicly visible, or can't access the forms), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead. The issue template has the same questions.
-
-You can preview the questions in [`tester-survey-en.md`](tester-survey-en.md) (English) or [`tester-survey-fa.md`](tester-survey-fa.md) (Persian) before taking the survey.
-
 ### Submit feedback
 
-Open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) with your responses.
+Open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md): which AI tool, language and path you used, what worked and what went wrong.
 
 ### Sanitize before sharing
 
@@ -79,7 +71,7 @@ To get useful diagnostic data, we need testers across these dimensions:
 
 | Variable | Needed coverage |
 |---|---|
-| LLM | Claude, ChatGPT, Gemini (at least one each) |
+| LLM | Claude, ChatGPT, Gemini (at least one each), plus any other assistant testers use |
 | Plan | Free tier, paid tier (at least one each) |
 | Language | English, Persian, mixed (at least one each) |
 | Path | Full Rewrite, Quick Fix Mode (at least one each) |

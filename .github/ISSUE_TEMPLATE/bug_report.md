@@ -20,7 +20,7 @@ What should have happened instead.
 
 1. LLM used: [Claude.ai / ChatGPT / Gemini / other]
 2. Plan: [Free / Pro / Plus / Team / etc.]
-3. Prompt file used: [which file, e.g. master-prompt-en-full.md, master-prompt.md, v4-lean.md, and the release version from CHANGELOG.md, currently v5.0.0]
+3. Prompt file used: [which file, e.g. master-prompt-en-full.md, master-prompt.md, and the release version from CHANGELOG.md, currently v5.0.0]
 4. Conversation language: [English / Persian]
 5. Resume output language: [English / Persian]
 6. Path chosen: [Full Rewrite / Quick Fix Mode]

@@ -10,11 +10,10 @@ This document tracks the current state of testing.
 
 **Active version:** v5.0.0. The recommended prompts are the module-built path-specific and universal files; they carry every current edit and the dedicated academic path.
 **Next test round:** Test 3 (formal, structured), see [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). No variant has been through a formal structured test yet.
-**Alternative architectures (retained, not the default):** V4-Lean / V4-Compressed / V4-Restated, three single-file packagings for users whose LLM struggles holding a long prompt. See [`../prompts/README.md`](../prompts/README.md).
 
 ---
 
-## V4 craft improvements (all three variants share these)
+## V4 craft improvements (carried into the current prompts)
 
 V4 incorporates six research-backed improvements over v3.1:
 
@@ -27,43 +26,12 @@ V4 incorporates six research-backed improvements over v3.1:
 
 ---
 
-## The three V4 variants
-
-### V4-Lean
-
-**File:** [`prompts/alternative-architectures/v4-lean.md`](../prompts/alternative-architectures/v4-lean.md)
-**Length:** ~2,800 lines
-**Hypothesis:** "Less is more on the audit specifically" — full V4 content plus the compressed Style B Pre-Generation Audit (~25 lines of imperative checks) instead of the verbose Style A audit (~80 lines). ("Style B" names this short audit style; it lives inside `v4-lean.md` itself. The separate styleB module pair that once mirrored it was retired in 5.1.0.)
-**Best for:** capable models where verbose audits might read as documentation; comparing against V4-Restated on the same scenario.
-**Known risk:** the compressed audit may miss edge cases that the verbose version catches.
-
-### V4-Compressed
-
-**Files:**
-- Prompt (paste into LLM): [`prompts/alternative-architectures/v4-compressed.md`](../prompts/alternative-architectures/v4-compressed.md)
-- Documentation (for maintainers only): [`prompts/alternative-architectures/v4-compressed-documentation.md`](../prompts/alternative-architectures/v4-compressed-documentation.md)
-
-**Length:** ~550 lines (prompt) + ~480 lines (separate documentation)
-**Hypothesis:** "Actions only beats verbose" — long prompts fail partly because LLMs treat verbose sections as reference material. An imperative-only prompt should execute more reliably.
-**Best for:** free-tier / smaller-model testing; confirming what's essential vs. what was padding.
-**Known risk:** compressed phrasing may be ambiguous to less-capable models. Judgment-based rules (domain-term protection, counter-evidence scan) lose worked examples and may misfire.
-
-### V4-Restated
-
-**File:** [`prompts/alternative-architectures/v4-restated.md`](../prompts/alternative-architectures/v4-restated.md)
-**Length:** ~2,900 lines
-**Hypothesis:** "Redundancy at the right moment" — the rules aren't the problem; the distance between rule and execution is. Restating critical rules at phase boundaries should reduce skipped steps.
-**Best for:** testers who would likely hit Module 09-skipped or Step 1.5-skipped failures; capable models that can handle longer context.
-**Known risk:** longest of the three. If salience decay scales with raw length, this may underperform V4-Lean despite having more guardrails.
-
----
-
 ## How testers can help
 
-Follow the structured protocol in [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). Run a real (or representative) application with one of the current v5 prompts — any of the 7 recommended path-specific/universal files — or, for the architecture-comparison track, one of the three V4 variants. Submit findings via the tester survey ([Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) for English, [Porsline](https://survey.porsline.ir/s/fThG3cXG) for Persian) or the [Test Feedback issue template](../.github/ISSUE_TEMPLATE/test_feedback.md).
+Follow the structured protocol in [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). Run a real (or representative) application with one of the current v5 prompts: any of the 7 recommended path-specific or universal files. Submit findings in a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md).
 
 The most useful comparisons:
-1. **Same scenario, different prompt files** — same posting and resume run through a path-specific prompt, the universal prompt, or a V4 variant.
+1. **Same scenario, different prompt files** — same posting and resume run through a path-specific prompt or the universal prompt.
 2. **Same file, different LLMs** — does a compressed prompt work better on Gemini Free than on ChatGPT Plus?
 3. **Craft validation** — do the calibrated feedback, source separation, technical-term verification, name-first header, and Natural Persian prose rules actually fire? (The per-edit scorecard in the Test 3 protocol covers each one.)
 4. **Edge case stress testing** — vague postings, mismatched seniority, regional misfit, bilingual mixing.
@@ -72,9 +40,8 @@ The most useful comparisons:
 
 ## What we'll do with results
 
-Test 3 results feed two open decisions, then this document gets updated:
+Test 3 results feed one open decision, then this document gets updated:
 1. **The parked inline-bold rule** (see [`../ROADMAP.md`](../ROADMAP.md)) — whether selective mid-sentence bolding of posting keywords helps recruiters or reads as an AI tell.
-2. **V4-variant convergence** — converge on the winning V4 architecture, retire the other two, and fold the winner's lesson back into the recommended prompts.
 
 ---
 

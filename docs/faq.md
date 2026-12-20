@@ -29,7 +29,7 @@ No. The prompt is free. You'll need access to an AI chat assistant (Claude, Chat
 We test primarily on Claude (claude.ai), but the prompt is designed to work on any modern LLM. Paid models (Claude Opus or the Fable tier, paid ChatGPT, paid Gemini) generally hold these long prompts more reliably and write noticeably better prose — especially for the Persian/RTL rendering and the multi-step audit. On a free model: use a path-specific prompt rather than the universal one, prefer the standard version over the compressed twin, and fall back to the compressed twin only for the universal prompt, context-window limits, or when the standard version starts forgetting rules.
 
 ### Why do I need a "fresh chat"?
-Custom GPTs, Claude Projects, Gemini Gems, and any "custom instructions" feature add system-level rules that interfere with this prompt's phase flow. The prompt assumes a clean LLM with no prior instructions. Always start in a regular new chat.
+Claude Projects, ChatGPT Projects, Gemini skills, and any "custom instructions" feature add system-level rules that interfere with this prompt's phase flow. The prompt assumes a clean LLM with no prior instructions. Always start in a regular new chat.
 
 ### How long does the full process take?
 Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5–10 for generation, summary iteration, honesty audit). Quick Rewrite: about 10 to 20 minutes. Quick Fix Mode: 5–10 minutes.
@@ -37,8 +37,8 @@ Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5�
 ### Does it work with PDF resumes?
 You can upload a PDF resume if your LLM supports file uploads (most major assistants do, Claude, ChatGPT and Gemini among them). Or paste the text directly. Both work.
 
-### Can I run the prompt as a Claude Project / Custom GPT / Gemini Gem?
-Yes. On Claude, the simplest way is the ready-made skill in [`skills/tailored-resume/`](../skills/tailored-resume/); the README explains how to install it. For other platforms, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files. Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
+### Can I run the prompt inside a project or as a skill?
+Yes. In any tool that loads skills (Claude, ChatGPT, Gemini, Copilot and others), the simplest way is the ready-made skill in [`skills/tailored-resume/`](../skills/tailored-resume/); the README explains how to install it, and says that only Claude has been tested so far. For other platforms, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files. Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.
 
 ---
 
@@ -48,7 +48,7 @@ Yes. On Claude, the simplest way is the ready-made skill in [`skills/tailored-re
 After you paste the job posting and your resume, the prompt runs a 12-question interview in 5 stages: Foundation → Impact → Soft skills → Differentiation → Closing. The questions are adapted to your specific posting and resume (not generic templates) so the answers it gets are usable raw material for the rewrite. 12 was the empirical sweet spot — 10 missed too much, 15 caused interview fatigue.
 
 ### What if the interview pushes back on my answer?
-That's intentional. When you give a vague or buzzword-y answer ("I'm a hardworking team player"), the prompt challenges you for a specific moment that demonstrates it. This is the main anti-exaggeration mechanism — vagueness is where exaggerated claims sneak in.
+That's intentional. When you give a vague or buzzword-y answer ("I'm a hardworking team player"), the prompt challenges you for a specific moment that demonstrates it. This is the main anti-exaggeration mechanism: vagueness is where exaggerated claims sneak in.
 
 ### Why does it ask if I have a sample of my own writing?
 The Professional Summary is the section most likely to feel AI-generated. If you share a sample of your own writing (LinkedIn bio, old summary, even a paragraph), the prompt mirrors your voice — sentence rhythm, vocabulary level, distinctive turns of phrase. The result is a summary that sounds like you, not like a template.
@@ -162,9 +162,6 @@ Gap Visibility (Module 06 Step 3.5) is a *preview snapshot* — short table, pri
 
 Module 09 Part A (post-resume coaching) is the *full development plan* — specific learning paths, demonstration projects, realistic time investments, transferable shortcuts, and a verification disclaimer. Fires opt-in after resume delivery. They don't duplicate; they serve different moments in the conversation.
 
-### What are the V4 files (V4-Lean / V4-Compressed / V4-Restated)?
-They are three alternative single-file packagings of the prompt, kept as a secondary option, not the default. Most people should use the recommended path-specific prompts (or the universal `master-prompt.md`), which are always current and include the academic path. The V4 files help mainly when your LLM keeps dropping rules partway through a long chat: `v4-lean` trims the audit, `v4-compressed` is imperative-only and short, and `v4-restated` repeats the critical rules right before each phase. See [`../prompts/README.md`](../prompts/README.md) for a description of each, and [`testing-status.md`](testing-status.md) for test status.
-
 ---
 
 ## Privacy / Safety
@@ -182,8 +179,8 @@ Yes, but **redact personal information** before sharing in a public GitHub issue
 
 ## Contributing
 
-### I tested the prompt — how do I share feedback?
-The fastest channel is the tester survey we developed — a structured 15-question form, about 5–10 minutes: the **[Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA)** for English, or the **[Porsline version](https://survey.porsline.ir/s/fThG3cXG)** for Persian. If you prefer GitHub (public, discussable), open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) instead; it covers the same questions.
+### I tested the prompt. How do I share feedback?
+Open a [Test Feedback issue](../.github/ISSUE_TEMPLATE/test_feedback.md) on GitHub. Say which AI tool, language and path you used, what worked and what went wrong, and quote the AI's exact line where you can. Remove personal details first: issues are public. Pull requests with fixes are welcome too.
 
 ### My LLM produced something weird — is this a bug?
 Probably yes. LLMs are stochastic so occasional weirdness is expected, but patterns of weirdness are bugs. Open a [bug report](../.github/ISSUE_TEMPLATE/bug_report.md) with reproduction steps.

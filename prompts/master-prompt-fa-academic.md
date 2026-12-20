@@ -7,7 +7,7 @@
 >
 > **When to use this file:** any PhD / postdoc / research / faculty application where the CV should be in Persian. For an English academic CV use `master-prompt-en-academic.md`.
 >
-> **Paste this entire file** as your first message in a fresh chat with Claude / ChatGPT / Gemini.
+> **Paste this entire file** as your first message in a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another).
 
 ---
 

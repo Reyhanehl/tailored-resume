@@ -4,14 +4,9 @@
 
 This folder holds every ready-to-paste master prompt. Pick **one** file, paste the whole thing as your first message in a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another), and follow along.
 
-There are two groups:
+Every prompt here is current and built from the same modules, split so you only paste what you need. Start with the [Quick decision guide](#quick-decision-guide) below.
 
-1. **Recommended prompts** (the default for almost everyone), always current, split so you only paste what you need.
-2. **Alternative architectures** (a secondary option), three single-file packagings for people whose LLM struggles to hold a long prompt.
-
-If you are not sure, use a recommended prompt. Start with the [Quick decision guide](#quick-decision-guide) below.
-
-> **For maintainers:** the recommended prompts are generated from the shared modules in [`../modules/`](../modules/) by [`../build.py`](../build.py). Do not hand-edit those prompt files; edit a module and run `python build.py`. The alternative-architecture files (`v4-*.md`) are standalone and hand-maintained. See [For maintainers](#for-maintainers).
+> **For maintainers:** the recommended prompts are generated from the shared modules in [`../modules/`](../modules/) by [`../build.py`](../build.py). Do not hand-edit those prompt files; edit a module and run `python build.py`. See [For maintainers](#for-maintainers).
 
 ---
 
@@ -106,26 +101,9 @@ Every recommended prompt is also available in a **compressed** version in the [`
 
 ---
 
-## Alternative architectures
-
-The [`alternative-architectures/`](alternative-architectures/) folder holds `v4-lean.md`, `v4-restated.md`, and `v4-compressed.md`: three **single-file** packagings of the prompt. They are a **secondary option, not the default.** They came out of an A/B/C experiment to find which packaging an LLM follows most reliably on a long prompt.
-
-**When you might reach for one:** your LLM keeps dropping rules partway through a long chat and you want a packaging built to fight that, or you simply prefer one complete file over choosing a path-specific prompt.
-
-**One honest caveat (applies to all three):** they predate the module build, so they are frozen snapshots. Their header order and section order were synced with the current prompts on 2026-07-18, but they carry only a **light academic branch, not the full dedicated academic path** (for a serious PhD/postdoc application use `master-prompt-*-academic.md` or the universal `master-prompt.md`), and they may be behind on a few of the newest fine edits. For most people the recommended prompts above are the better choice.
-
-| File | What it is | Reach for it when |
-|---|---|---|
-| `alternative-architectures/v4-lean.md` | Full content, with a trimmed imperative pre-flight audit instead of the long checklist. | Your LLM seems to treat the long audit as reference text and skips it. |
-| `alternative-architectures/v4-restated.md` | Full content, and it repeats the most critical rules right before each phase (`PHASE BOUNDARY RECAP`). | Your LLM forgets earlier rules by the time it writes the resume. |
-| `alternative-architectures/v4-compressed.md` | Imperative-only, ~550 lines. Shortest complete prompt. | Weak or free models, or a very tight context window. |
-| `alternative-architectures/v4-compressed-documentation.md` | A maintainer reference that explains `v4-compressed.md`. **Not a prompt.** | Never paste it into an LLM; it is for people editing the compressed file. |
-
----
-
 ## Every prompt at a glance
 
-All 17 prompt files plus one maintainer reference (the 7 main ones here, plus the `compressed/` and `alternative-architectures/` subfolders), so you can see the whole shape at once.
+All 14 prompt files (the 7 main ones here, plus their twins in `compressed/`), so you can see the whole shape at once.
 
 | File | Language | Role | Depth | Group |
 |---|---|---|---|---|
@@ -143,10 +121,6 @@ All 17 prompt files plus one maintainer reference (the 7 main ones here, plus th
 | `compressed/master-prompt-fa-academic-compressed.md` | Persian | Academic CV | Full only | Recommended (compressed) |
 | `master-prompt.md` | English + Persian | Industry + Academic | Full + Quick Fix | Recommended (universal) |
 | `compressed/master-prompt-compressed.md` | English + Persian | Industry + Academic | Full + Quick Fix | Recommended (universal, compressed) |
-| `alternative-architectures/v4-lean.md` | English + Persian | Industry (light academic) | Full + Quick Fix | Alternative architecture |
-| `alternative-architectures/v4-restated.md` | English + Persian | Industry (light academic) | Full + Quick Fix | Alternative architecture |
-| `alternative-architectures/v4-compressed.md` | English + Persian | Industry (light academic) | Full + Quick Fix | Alternative architecture |
-| `alternative-architectures/v4-compressed-documentation.md` | n/a | n/a | n/a | Maintainer reference (not a prompt) |
 
 Older versions live in [`archive/`](archive/) for history; they are not for use. See [`archive/README.md`](archive/README.md).
 
@@ -162,5 +136,3 @@ The recommended prompts are built, not written. To change a rule:
 4. `python build.py --list` shows the module recipe for each prompt.
 
 The build script preserves each prompt's header block (everything up to `# BEGIN PROMPT`) and regenerates the body from the modules. Full prompts are written to this folder; compressed twins are written to `compressed/`.
-
-The alternative-architecture files (`alternative-architectures/v4-*.md`) are **not** built by `build.py`. They are standalone and hand-maintained; changes to them must be applied by hand.

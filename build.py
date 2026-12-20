@@ -16,7 +16,7 @@ and every prompt is regenerated fresh, guaranteed consistent with the modules.
 
 USAGE
 -----
-    python build.py            # rebuild every prompt and the Claude skill
+    python build.py            # rebuild every prompt and the skill
     python build.py --check    # verify prompts and skill are up to date, do not write
     python build.py --list     # list the build recipes and exit
     python build.py --zip      # rebuild, then package the skill as dist/tailored-resume.zip
@@ -101,7 +101,7 @@ COMPRESS_TARGETS = [
 
 
 # ----------------------------------------------------------------------
-# Claude skill: ONE skill folder built from the same modules, so the
+# Skill (open Agent Skills format): ONE skill folder built from the same modules, so the
 # skill and the paste-in prompts can never drift apart.
 #   SKILL.md      frontmatter + skill notes + the orchestrator (Module 00)
 #   references/   every other module, read only when its step comes up
@@ -151,7 +151,7 @@ SKILL_ASSETS = [
 
 SKILL_NOTES = """# Tailored Resume
 
-This skill is the Tailored Resume system packaged for Claude. It carries the same rules as the project's paste-in prompts and is built from the same source modules. The orchestrator below runs the session; every other module is a file in `references/`, read only when its step comes up.
+This skill is the Tailored Resume system packaged in the open Agent Skills format, so any AI tool that loads skills can use it. It carries the same rules as the project's paste-in prompts and is built from the same source modules. The orchestrator below runs the session; every other module is a file in `references/`, read only when its step comes up.
 
 ## Reference files: read each one at the step that needs it
 
@@ -197,6 +197,10 @@ def contents_list(body: str) -> str:
 
 def skill_text_files() -> dict:
     """Every text file of the skill folder, keyed by path inside the folder."""
+    # Portability (Agent Skills spec): lowercase name with single hyphens, at most 64
+    # characters, equal to the folder name; only standard frontmatter fields.
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", SKILL_NAME) or len(SKILL_NAME) > 64 or SKILL_DIR.name != SKILL_NAME:
+        raise SystemExit(f"SKILL_NAME '{SKILL_NAME}' breaks the Agent Skills name rules or differs from its folder.")
     if len(SKILL_DESCRIPTION) > 1024:
         raise SystemExit(f"SKILL_DESCRIPTION is {len(SKILL_DESCRIPTION)} characters; the limit is 1,024.")
     if ": " in SKILL_DESCRIPTION or " #" in SKILL_DESCRIPTION:
@@ -285,17 +289,23 @@ def release_notes(tag: str) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     print("\n".join(body))
-    print("\n---\n\n**Claude users:** download `tailored-resume.zip` below and add it as a skill "
-          "(steps in the README). **Every other AI tool:** use the paste-in prompts in `prompts/`.")
+    print("\n---\n\n**Tools that load skills (Claude, ChatGPT, Gemini, Copilot and others):** "
+          "download `tailored-resume.zip` below (steps in the README; only Claude has been tested). "
+          "**Every other AI tool:** use the paste-in prompts in `prompts/`.")
     return 0
 
 
 def zip_skill() -> Path:
-    """Package the skill folder for upload: the folder sits at the zip's root."""
+    """Package the skill folder for upload: the folder sits at the zip's root.
+
+    Hidden files are never packed (some tools, such as the Gemini app, refuse them).
+    """
     DIST.mkdir(exist_ok=True)
     out = DIST / f"{SKILL_NAME}.zip"
+    files = sorted(p for p in SKILL_DIR.rglob("*")
+                   if p.is_file() and not any(part.startswith(".") for part in p.relative_to(SKILL_DIR).parts))
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:
-        for path in sorted(p for p in SKILL_DIR.rglob("*") if p.is_file()):
+        for path in files:
             zf.write(path, f"{SKILL_NAME}/{path.relative_to(SKILL_DIR).as_posix()}")
     return out
 

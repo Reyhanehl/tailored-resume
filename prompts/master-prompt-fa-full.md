@@ -9,7 +9,7 @@
 >
 > **Estimated size:** ~2,800 lines (vs ~3,600 for the universal master prompt).
 >
-> **Paste this entire file** as your first message in a fresh chat with Claude / ChatGPT / Gemini.
+> **Paste this entire file** as your first message in a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another).
 
 ---
 

@@ -8,7 +8,7 @@ license: CC-BY-NC-ND-4.0
 
 # Tailored Resume
 
-This skill is the Tailored Resume system packaged for Claude. It carries the same rules as the project's paste-in prompts and is built from the same source modules. The orchestrator below runs the session; every other module is a file in `references/`, read only when its step comes up.
+This skill is the Tailored Resume system packaged in the open Agent Skills format, so any AI tool that loads skills can use it. It carries the same rules as the project's paste-in prompts and is built from the same source modules. The orchestrator below runs the session; every other module is a file in `references/`, read only when its step comes up.
 
 ## Reference files: read each one at the step that needs it
 

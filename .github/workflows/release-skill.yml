@@ -1,4 +1,4 @@
-# Release the Claude skill automatically.
+# Release the skill automatically.
 #
 # Before tagging, rename the CHANGELOG's "## [Unreleased]" heading to the new
 # version, for example "## [5.1.0] - 2027-01-10", and commit. Then push a tag
