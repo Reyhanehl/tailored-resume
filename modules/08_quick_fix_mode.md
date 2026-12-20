@@ -51,7 +51,7 @@ Why this matters: lossy paraphrasing is subtly dishonest. It makes the claim *le
 
 ## How Quick Fix Mode works
 
-You've already completed Phase 1 (Module 06), you have the job posting, the current resume, and the target region. You know the top 15 keywords and the gaps.
+You've already completed Phase 1 (Module 06), you have the job posting, the current resume, and the target region. You know the posting's keywords (must-have and nice-to-have) and the gaps.
 
 Skip Phase 2. Go directly to producing a **Quick Fix Report** that lists every specific change the user should make to their existing resume to tailor it to this posting.
 
@@ -101,7 +101,7 @@ For each change, give:
 - **Why** (one line, what this change accomplishes)
 
 ### Section 2 - Keyword additions
-For each of the top 15 keywords from Phase 1 that is **missing or underrepresented** in the user's current resume, give:
+For each keyword from Phase 1 that is **missing or underrepresented** (must-haves first) in the user's current resume, give:
 
 - **Keyword:** [exact phrase from job posting]
 - **Where to add it:** [specific section + specific role + specific position, e.g., "Skills section, technical skills row" or "Experience under [Company Name], add as new 2nd bullet"]

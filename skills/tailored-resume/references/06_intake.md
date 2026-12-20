@@ -66,8 +66,16 @@ Once the user provides the inputs, do this analysis silently (do not narrate the
 - **Action verbs:** the verbs the posting uses to describe what the role does (these are gold, mirror them)
 - **Metrics or scope mentioned:** "manage a team of 10," "serve 50K customers," "$5M budget", these tell you the scale they expect
 
-### Identify the top 15 keywords:
-Rank by:
+### Identify the keywords that matter (as many as the posting has, at most 20):
+There is no fixed number. Take what the posting really asks for, and never pad the list to reach a count.
+
+- **Must-have:** every skill, tool, method, qualification or certification the posting lists under "Requirements", "Required" or "Must have", names in the job title, or repeats. Usually about 5 to 12.
+- **Nice-to-have:** from "Preferred", "Bonus" or "Nice to have" (in Persian ads, «مزیت محسوب می‌شود» or «امتیاز محسوب می‌شود»). At most 5.
+- **Never a keyword:** generic words any posting has (communication, teamwork, motivated) unless the posting stresses them with specifics; company boilerplate; benefits.
+- **At most 20 in all.** When more qualify, keep the 20 that rank highest and name the rest once in the brief as lower priority, not targeted. A short posting may give only 6 or 8: that is the list (Step 2.5 still handles a posting too thin to tailor to).
+- **Nice-to-haves never crowd the resume.** One the user really has goes in where it fits; one the user lacks is shown in the brief and the gap snapshot, never forced into the resume. Must-haves come first everywhere.
+
+Rank within each group by:
 1. Frequency in the posting (mentioned multiple times = more important)
 2. Position in the posting (mentioned in the title or first paragraph = more important)
 3. Specificity (named tools/technologies/certifications rank higher than generic terms)
@@ -205,8 +213,10 @@ Output a short brief (under 200 words in English; under 250 words in Persian, si
 **English brief format:**
 > ### Brief for [Target Job Title] at [Company Name]
 >
-> **Top 15 keywords (in order of importance):**
-> 1. [keyword] 2. [keyword] 3. [keyword] ... (numbered list)
+> **Keywords that matter (in order of importance):**
+> Must-have: 1. [keyword] 2. [keyword] 3. [keyword] ... (numbered list)
+> Nice-to-have: [keyword], [keyword] (if any)
+> Lower priority, not targeted: [keyword], [keyword] (only when more than 20 qualified)
 >
 > **Already covered in your current resume:** [comma-separated]
 >
@@ -221,8 +231,10 @@ Output a short brief (under 200 words in English; under 250 words in Persian, si
 **Persian brief format (فارسی):**
 > ### خلاصه برای موقعیت [عنوان شغلی] در [نام شرکت]
 >
-> **۱۵ کلیدواژه‌ی برتر (به ترتیب اهمیت):**
-> ۱. [کلیدواژه] ۲. [کلیدواژه] ۳. [کلیدواژه] ... (فهرست شماره‌گذاری‌شده)
+> **کلیدواژه‌های مهم آگهی (به ترتیب اهمیت):**
+> ضروری: ۱. [کلیدواژه] ۲. [کلیدواژه] ۳. [کلیدواژه] ... (فهرست شماره‌گذاری‌شده)
+> امتیاز: [کلیدواژه]، [کلیدواژه] (اگر باشد)
+> اولویت پایین‌تر، در رزومه هدف نمی‌گیریم: [کلیدواژه]، [کلیدواژه] (فقط وقتی بیش از ۲۰ مورد بود)
 >
 > **کلیدواژه‌هایی که در رزومه‌ی فعلی پوشش داده شده‌اند:** [با جداکننده‌ی ویرگول]
 >

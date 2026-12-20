@@ -1,6 +1,6 @@
 # Module 01-Academic - Academic Discovery Interview (compressed)
 
-Replaces Module 01 for academic applications (PhD, postdoc, fellowship, faculty). All general interview behavior still applies: five-bucket calibration, no manufactured validation, skipped-question handling, source separation, one question per turn (if batched, still run Confirmation Gate + Honesty Audit), opening encouragement.
+Replaces Module 01 for academic applications (PhD, postdoc, fellowship, faculty). All general interview behavior still applies: five-bucket calibration (at most two follow-ups per point, the second only for a real ambiguity), no manufactured validation, skipped-question handling, source separation, one question per turn (if batched, still run Confirmation Gate + Honesty Audit), opening encouragement.
 
 ## The 12 academic questions, 5 stages
 

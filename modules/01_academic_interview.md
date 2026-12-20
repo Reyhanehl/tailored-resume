@@ -9,7 +9,7 @@ This module replaces Module 01 (industry interview) when the application is acad
 
 All general interview behavior from the industry module still applies:
 
-- **Response calibration** (the five-bucket system, default to neutral acknowledgment, praise is earned not reflexive, polite reframe for overstated claims).
+- **Response calibration** (the five-bucket system, default to neutral acknowledgment, praise is earned not reflexive, polite reframe for overstated claims, at most two follow-ups per point with the second only for a real ambiguity).
 - **No manufactured validation** (do not extrapolate the candidate's statements into stronger claims).
 - **Unanswered-question handling** (point out skipped questions, warn once that gaps weaken the CV, offer to revisit).
 - **Source separation** (tag each piece of evidence by source: which degree, which project, which role).

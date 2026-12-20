@@ -25,7 +25,7 @@
 
 A carefully designed prompt that turns any LLM into a **resume strategist and writing coach that learns your background through a real conversation**, with three core commitments:
 
-1. **Tailor deeply, not superficially.** Silently extracts the top 15 keywords from the posting, classifies your resume against them, scans five layers of your background for transferable bridges, then rebuilds bullets and summary to surface what actually matters for *this* role.
+1. **Tailor deeply, not superficially.** Extracts the keywords the posting really asks for (every must-have, up to five nice-to-haves, at most 20, never padded to a set number), classifies your resume against them, scans five layers of your background for transferable bridges, then rebuilds bullets and summary to surface what actually matters for *this* role.
 2. **Learn your real strengths through conversation.** 12 structured questions across 5 stages, adapted to your specific posting and resume. Pushes back when you give vague answers. Uses your actual phrasings and concrete moments in the final resume.
 3. **Refuse to exaggerate.** Every claim traces back to something you said or something already in your resume. Honesty Audit runs before delivery. You do the final audit yourself, so you can back up every line in the interview.
 
@@ -118,7 +118,7 @@ Other AI tools keep using the paste-in prompts above; they hold exactly the same
 <summary><b>🔍 Tailoring &amp; analysis</b></summary>
 <br>
 
-- **Silent keyword extraction.** Pulls the top 15 keywords from the posting, ranked by frequency, prominence (title/required vs. nice-to-have), and specificity. Used as the targeting criteria for the rewrite.
+- **Keyword extraction.** Pulls the keywords that matter from the posting: every must-have and up to five nice-to-haves, at most 20 in all, never padded to a set number. Ranked by frequency, prominence (title/required vs. nice-to-have), and specificity. Used as the targeting criteria for the rewrite.
 - **Evidence-quoting analysis.** For each keyword, classifies your resume as *present / weak / missing*, and cites the exact line that justified the call. No vague judgments.
 - **Counter-evidence scan.** Before declaring any industry or domain gap, scans five layers of your resume: role titles, company names, client/project descriptions, coursework/certifications, languages/interests. Surfaces transferable bridges instead of writing them off.
 - **Domain-term protection.** Distinguishes legitimate field terminology ("microservices architecture", "stakeholder management", "persona analysis") from empty self-praise ("results-driven", "synergistic"). Keeps the first, replaces the second.
@@ -311,7 +311,7 @@ After generation, delivers:
 ```mermaid
 flowchart TD
     A["Phase 0: Language setup, English or Persian"] --> B["Phase 1: Intake, your job posting and current resume"]
-    B --> C["Silent analysis: top keywords, evidence-quoted comparison to your resume, five-layer counter-evidence scan, skill-gap snapshot"]
+    B --> C["Posting and resume analysis: top keywords, evidence-quoted comparison to your resume, five-layer counter-evidence scan, skill-gap snapshot"]
     C --> D{"Choose your path"}
     D -->|"Resume needs real work"| E["Phase 2: Discovery interview, 12 adaptive questions with pushback on vague answers"]
     D -->|"Short on time, resume undersells you"| Q["Quick Rewrite: one message of short questions per role, answered at once"]
@@ -408,7 +408,7 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 ### این سیستم چه کار می‌کنه
 
 - **مصاحبه‌ی اکتشاف ۱۲ سؤالی** که با آگهی شغل و رزومه‌ی فعلی تو تطبیق داده می‌شه و وقتی جواب‌هات کلی و بی‌محتوا بشن، باهات بحث می‌کنه و چالشت می‌کشه
-- **تطبیق عمیق با آگهی**: استخراج خاموش ۱۵ کلیدواژه‌ی برتر، مقایسه‌ی شواهد-محور با رزومه‌ات (نقل دقیق خط منبع)، اسکن ۵ لایه‌ای برای پل‌های قابل انتقال
+- **تطبیق عمیق با آگهی**: استخراج کلیدواژه‌های مهم آگهی (همه‌ی ضروری‌ها و چند امتیاز، حداکثر ۲۰ تا)، مقایسه‌ی شواهد-محور با رزومه‌ات (نقل دقیق خط منبع)، اسکن ۵ لایه‌ای برای پل‌های قابل انتقال
 - **حساب‌رسی صداقت** قبل از تحویل: هر ادعا به پاسخ تو یا خط رزومه‌ی موجودت ردیابی می‌شه
 - **پیشگیری از حس ترجمه‌ی AI در فارسی**: پنج الگوی ریتمی مشخص که فارسی AI رو لو می‌ده و باید اجتناب بشن
 - **هماهنگی با پلتفرم‌های ایرانی**: جاب‌ویژن، جابینجا، ایران‌تلنت، کاربوم؛ هر کدوم نیاز متفاوتی دارن

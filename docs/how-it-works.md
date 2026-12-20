@@ -25,14 +25,14 @@ Three things gathered from the user:
 - Current resume (text or file)
 - Target country/region
 
-Then the prompt does several things silently, before delivering a brief:
+Then, before delivering a short brief, the prompt does several things:
 
-**Silent keyword extraction.** Pulls the top 15 keywords from the posting, ranked by:
+**Keyword extraction.** Pulls the keywords that matter from the posting: every must-have (required, in the title, or repeated) and up to five nice-to-haves, at most 20 in all. There is no fixed count: a short posting may give six, and the list is never padded to reach a number. Ranked by:
 - **Frequency** in the posting
 - **Prominence** (job title vs. required-skills vs. nice-to-have)
 - **Specificity** (concrete tools/skills over generic terms)
 
-**Evidence-quoting comparison.** For each top-15 keyword, classifies the user's resume as *present / weak / missing* — and cites the exact source line. This rule exists because the V2-era prompt was previously found to misjudge keyword presence/absence with no way for the user to verify. Now every classification is backed by a quote.
+**Evidence-quoting comparison.** For each keyword, classifies the user's resume as *present / weak / missing*, and cites the exact source line. This rule exists because the V2-era prompt was previously found to misjudge keyword presence/absence with no way for the user to verify. Now every classification is backed by a quote.
 
 **Counter-evidence scan.** Before declaring any industry or domain gap, scans five layers of the resume:
 1. Role titles
@@ -109,7 +109,7 @@ This is THE anti-exaggeration mechanism in the interview phase. Without pushback
 1. **Header order** — your name leads (largest), with the POSTING's target role as a smaller, lighter professional-title line beneath it (not the user's current title), then contact
 2. **Tailoring discipline + page length** — seniority-calibrated (entry 1, mid 1–2, senior 2, executive 2–3), same in both languages
 3. **Seniority content calibration** — don't write a CTO resume for a mid-level role
-4. **Keyword mirror** — every bullet reflects at least one top-15 keyword
+4. **Keyword mirror** — every bullet reflects at least one posting keyword
 5. **Interactive steps verification** — Template Choice + Summary tone + Resume language all asked
 6. **Persian/RTL check** — translation, intensifiers, rendering, alignment, prose rhythm (skip if English)
 7. **AI tells check** — parallel structure, predictable adjective chains, generic transitions, buzzword soup
@@ -255,7 +255,7 @@ Best when:
 Instead of the 12-question interview, the prompt produces a structured **7-section edit report**:
 
 1. **Critical changes** (header, summary, structural issues) — location / current text / paste-ready rewrite / why
-2. **Keyword additions** — for each missing/weak top-15 keyword: paste-ready template bullet with placeholders + ⚠️ confirmation flag
+2. **Keyword additions** — for each missing or weak keyword: paste-ready template bullet with placeholders + ⚠️ confirmation flag
 3. **Buzzwords to remove** — each banned phrase → specific concrete replacement
 4. **Bullets to rewrite** — each weak bullet → paste-ready rewrite in XYZ/STAR format
 5. **Sections to add/remove/reorder**
