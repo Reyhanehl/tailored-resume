@@ -2,7 +2,7 @@
 
 > **[🇮🇷 نسخه‌ی فارسی](README.fa.md)**
 
-This folder holds every ready-to-paste master prompt. Pick **one** file, paste the whole thing as your first message in a fresh chat with Claude, ChatGPT, or Gemini, and follow along.
+This folder holds every ready-to-paste master prompt. Pick **one** file, paste the whole thing as your first message in a fresh chat with any AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another), and follow along.
 
 There are two groups:
 

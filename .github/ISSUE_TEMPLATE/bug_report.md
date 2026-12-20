@@ -16,7 +16,7 @@ What should have happened instead.
 
 ## How to reproduce
 
-**Component:** [prompt / dashboard / templates / docs] — for dashboard bugs, skip steps 1-7 and give: your browser + version, and (a sanitized version of) what you pasted.
+**Component:** [prompt / templates / docs]
 
 1. LLM used: [Claude.ai / ChatGPT / Gemini / other]
 2. Plan: [Free / Pro / Plus / Team / etc.]

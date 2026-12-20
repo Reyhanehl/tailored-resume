@@ -220,7 +220,7 @@ The prompt is built from 14 modular components that compose into the master prom
 | 09 | Post-Resume Coaching — opt-in skill plan + interview prep with realistic disclaimer |
 | 10 | Background Profile — end-of-session structured export (tagged skills, story bank, application record) + start-of-session reuse via a short delta interview |
 
-These can be used as a single hybrid prompt (one file) or as separate skill files in a Claude Project, Custom GPT, or Gemini Gem.
+These can be used as a single hybrid prompt (one file) or as separate skill files in a Claude Project, Custom GPT, Gemini Gem or a similar feature of another assistant.
 
 ---
 

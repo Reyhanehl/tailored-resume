@@ -1,6 +1,6 @@
 ---
 name: tailored-resume
-description: Tailors a resume or academic CV to one job posting, in English or Persian (Farsi), without inventing or inflating anything. Use for resume or CV tailoring, rewriting or fixing.
+description: Tailors a resume or academic CV to one job posting, in English or Persian (Farsi), without inventing or inflating anything, and checks every claim before delivery. Use whenever someone wants to tailor, rewrite, fix or check a resume or CV for a job, PhD, postdoc or faculty application, or make it ATS-friendly, and for the cover letter, length-limited motivation letter or interview prep that follow (رزومه, سی‌وی, نامه پوششی, انگیزه‌نامه).
 license: CC-BY-NC-ND-4.0
 ---
 
@@ -33,7 +33,7 @@ This skill is the Tailored Resume system packaged for Claude. It carries the sam
 - **Everything is here.** Every path is available in this skill: Full Rewrite Journey, Quick Rewrite, Quick Fix Mode and the academic CV path. Where a module says "this prompt" may lack a module, or points the user to another prompt file (`master-prompt-*.md`), ignore that and switch paths directly. "This prompt" in the modules means this skill.
 - **No fresh chat needed.** The modules' advice to paste the prompt into a fresh chat is for the paste-in prompts, not for this skill.
 - **If the first message already holds the task** (a posting, a resume or a request), still ask the language question first, then use what the user already sent instead of asking for it again.
-- **Repository leftovers.** Where a module mentions the project's `templates/` folder, the same templates are in `assets/`. The offline dashboard lives in the project's repository, not in this skill: still emit the machine-readable data block as the output module says, and mention the dashboard only if the user wants to view the result there.
+- **Repository leftovers.** Where a module mentions the project's `templates/` folder, the same templates are in `assets/`.
 - **Word templates** are in `assets/`: `assets/resume_english_ats.docx`, `assets/resume_english_ats_skills-categorized.docx`, `assets/resume_persian_rtl.docx`, `assets/resume_persian_rtl_skills-categorized.docx`. If you can create files here and the user wants a Word file, fill a copy of the matching template with the approved resume; otherwise deliver Markdown as the output module describes.
 - **Language.** The modules are written in English with Persian message texts; talk to the user in the conversation language they choose.
 

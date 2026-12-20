@@ -29,7 +29,7 @@
 
 1. برای دیدن روش پیشنهادی، [`test-protocol.md`](test-protocol.md) رو بخون
 2. یه پرامپت از [`../prompts/`](../prompts/) بردار — فایل‌های پیشنهادی فعلی همون ۷ پرامپت مسیر-محور و جامع‌ان ([راهنمای تصمیم سریع](../prompts/README.md#quick-decision-guide) رو ببین)؛ واریانت‌های تاریخی V4 (`v4-lean.md`، `v4-compressed.md`، `v4-restated.md`) توی [`../prompts/alternative-architectures/`](../prompts/alternative-architectures/) هستن و به‌عنوان یه شاخه‌ی جداگانه برای مقایسه‌ی معماری تست می‌شن
-3. یه **چت تازه** با LLM موردنظرت باز کن (Claude / ChatGPT / Gemini)
+3. یه **چت تازه** با LLM موردنظرت باز کن (Claude، ChatGPT، Gemini یا هر ابزار دیگه)
 4. پرامپت رو پیست کن
 5. با یه آگهی شغلی واقعی یا نماینده‌ی واقعیت، کل جریان رو طی کن
 6. **[نظرسنجی پرس‌لاین](https://survey.porsline.ir/s/fThG3cXG) رو پر کن** — یا اگه ترجیح می‌دی، یه [ایشوی GitHub](../.github/ISSUE_TEMPLATE/test_feedback.md) باز کن

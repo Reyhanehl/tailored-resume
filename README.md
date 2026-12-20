@@ -13,23 +13,11 @@
 <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badge-status-dark.svg"><img src="docs/assets/badge-status-light.svg" alt="Status: v5.0.0 active" height="30"></picture></a>
 <a href="#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badge-setup-dark.svg"><img src="docs/assets/badge-setup-light.svg" alt="Setup: no API key, no install" height="30"></picture></a>
 
-**[⚡ Quick start](#quick-start)** · **[🧭 Which prompt?](prompts/README.md#quick-decision-guide)** · **[✨ Features](#features)** · **[🖥️ Dashboard](#dashboard)** · **[🇮🇷 فارسی](#farsi)**
+**[⚡ Quick start](#quick-start)** · **[🧭 Which prompt?](prompts/README.md#quick-decision-guide)** · **[✨ Features](#features)** · **[🇮🇷 فارسی](#farsi)**
 
 **[🇮🇷 نسخه‌ی فارسی این صفحه](README.fa.md)**
 
 </div>
-
----
-
-## 😤 The problem with current AI resume tools
-
-Most AI resume tools have the same three failure modes:
-
-1. **They invent things.** Ask for "10 years of Python experience" (even if you have 2) and they'll write it. The resume looks impressive until the interview, where it collapses.
-2. **They produce generic outputs.** Every resume reads like the same five adjectives shuffled. "Results-driven, passionate, dynamic team player." Recruiters can spot AI-written resumes in seconds.
-3. **They don't actually tailor.** They take your existing resume, swap a few keywords from the posting, and call it tailored. The bullets, summary, and emphasis are unchanged.
-
-This project is built to fix all three.
 
 ---
 
@@ -42,37 +30,6 @@ A carefully designed prompt that turns any LLM into a **resume strategist and wr
 3. **Refuse to exaggerate.** Every claim traces back to something you said or something already in your resume. Honesty Audit runs before delivery. You do the final audit yourself, so you can back up every line in the interview.
 
 It works for any field, any seniority level, any language combination, and produces output calibrated to whichever job market you're targeting.
-
----
-
-## ⚖️ What makes it different
-
-| Feature | This project | Typical AI resume tools |
-|---|:---:|:---:|
-| Refuses to exaggerate experience, scope, or metrics | ✅ | ❌ |
-| Learns your background through conversation (12 adaptive questions) | ✅ | ❌ |
-| Pushes back when your answers are vague | ✅ | ❌ |
-| Tailors bullets to the specific posting (not just keywords) | ✅ | Partial |
-| Scans 5 layers of your resume for transferable bridges | ✅ | ❌ |
-| Cites the exact line from your resume when judging it | ✅ | ❌ |
-| Bilingual: English + Persian (فارسی) | ✅ | Rare |
-| Persian-aware: natural prose, not English-translated feel | ✅ | ❌ |
-| Persian RTL technical rendering that works in Word | ✅ | ❌ |
-| Regional calibration (US/UK/EU vs. Iran vs. GCC) | ✅ | ❌ |
-| Iranian platform-aware (Jobvision, Jobinja, IranTalent) | ✅ | ❌ |
-| Seniority-calibrated page length (entry/mid/senior/exec) | ✅ | ❌ |
-| Three bullet frameworks (XYZ/STAR/CAR) by experience level | ✅ | Sometimes |
-| Anti-AI-tells: avoids parallel structure, predictable adjectives | ✅ | ❌ |
-| Asks for your writing sample to match your voice | ✅ | ❌ |
-| Pre-application skill gap snapshot (informational, not advisory) | ✅ | ❌ |
-| Post-resume skill plan + STAR interview prep (opt-in) | ✅ | ❌ |
-| Reusable Background Profile: interview once, reuse for every next posting | ✅ | ❌ |
-| Offline visual dashboard for the result (included) | ✅ | ❌ |
-| Quick Rewrite: one message of short questions when you're short on time | ✅ | ❌ |
-| Optional Quick Fix Mode for already-strong resumes | ✅ | ❌ |
-| Catches underselling too, not just exaggeration | ✅ | ❌ |
-| Installs as a Claude skill (loads only the parts it needs) | ✅ | ❌ |
-| Free, no API key, works in any LLM chat | ✅ | Many paid |
 
 ---
 
@@ -131,7 +88,7 @@ flowchart TD
 
 ### Step 2: Open a fresh chat and paste
 
-1. **Open a fresh chat** with your preferred LLM: [Claude](https://claude.ai) · [ChatGPT](https://chat.openai.com) · [Gemini](https://gemini.google.com). Free tiers work, but **paid models (e.g. Claude Opus or the Fable tier, paid ChatGPT/Gemini) generally produce noticeably higher-quality results.** On a free model: prefer the path-specific prompt over the universal one, and the standard version over the compressed one; switch to the compressed twin only if you hit context limits or the standard version misbehaves. See [`prompts/README.md`](prompts/README.md).
+1. **Open a fresh chat** in any AI chat assistant you like: Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another one. The prompt is plain text and not tied to any one tool. Free tiers work, but **paid models (e.g. Claude Opus or the Fable tier, paid ChatGPT/Gemini) generally produce noticeably higher-quality results.** On a free model: prefer the path-specific prompt over the universal one, and the standard version over the compressed one; switch to the compressed twin only if you hit context limits or the standard version misbehaves. See [`prompts/README.md`](prompts/README.md).
 2. **Copy the entire content** of your chosen prompt file and paste as your first message.
 3. **When asked, paste your job posting and current resume.** Answer the discovery interview honestly and with detail (short answers produce generic resumes).
 4. **Receive your tailored resume** plus an optional skill plan + interview prep guide.
@@ -151,28 +108,6 @@ Other AI tools keep using the paste-in prompts above; they hold exactly the same
 
 **Always review the final output yourself.** Expect a few back-and-forth iterations with your AI assistant to refine wording, fix awkward phrasing, and correct mistakes; the first generated draft is never ready to submit as-is. **You are responsible for verifying the accuracy of the final content:** any AI model can make mistakes or hallucinate, and inaccurate or incomplete information you provide will produce errors in the resume. The prompt's Honesty Audit checks consistency, not real-world truth, and it tells you the same thing.
 
-
----
-
-<a id="dashboard"></a>
-## 🖥️ The dashboard: see your result properly
-
-The repo includes a **local, offline visual dashboard**: open [`dashboard/index.html`](dashboard/index.html) in any browser (double-click, nothing to install), paste the LLM's final output, and see your resume rendered as a real page next to the analysis that came with it.
-
-> 📥 **How to open it:** clicking `index.html` on GitHub only shows its code, GitHub does not run web pages. To use the dashboard, download it first: on the repo's main page use the green **Code → Download ZIP** (or the file's **Download raw file** button), then double-click `index.html` to open it in your browser. It runs fully offline, so your resume never leaves your computer.
-
-<div align="center">
-<img src="docs/assets/dashboard-preview.svg" alt="Dashboard preview: rendered resume page next to keyword, gap, and interview-talking-point cards" width="840">
-</div>
-
-- 📄 **Real resume layout**: name-first header, professional title line, clean sections; one-click **PDF and Word (.doc)** export, both auto-named from the Tailoring Report's suggested filename
-- 🟢 **Keyword coverage** from the Tailoring Report, shown as chips
-- 🟠 **Gaps remaining**: what to prepare for the interview, not fabricate
-- 💬 **Interview talking points** parsed from your report
-- 🇮🇷 **Full Persian support**: automatic RTL rendering (centered header, right-aligned body), bilingual UI
-- 🔒 **100% offline**: one self-contained file, zero network requests; your resume never leaves your computer
-
-See [`dashboard/README.md`](dashboard/README.md) for details.
 
 ---
 
@@ -367,8 +302,6 @@ After generation, delivers:
 
 - **What the v5 resume structure looks like:** a name-first header with the posting's target-role title beneath it and one contact line; a 1 to 3 line role intro under each job; bullets opening with bold labels of 1 to 3 words that mirror posting keywords; skills split into Professional + Technical (flat or categorized, your choice at Template Choice).
 
-Paste it all into the [dashboard](dashboard/index.html) to see it rendered visually.
-
 </details>
 
 ---
@@ -417,7 +350,7 @@ For the design rationale behind each phase, see [`docs/how-it-works.md`](docs/ho
 
 ## 📄 Examples
 
-> See [`docs/examples.md`](docs/examples.md) for real (anonymized) test sessions, what the prompt kept, adjusted, and cut, and why. For a visual demo right now, open the [dashboard](dashboard/index.html) and press "Load sample". If you'd like to contribute an example, see [CONTRIBUTING.md](CONTRIBUTING.md).
+> See [`docs/examples.md`](docs/examples.md) for real (anonymized) test sessions, what the prompt kept, adjusted, and cut, and why. If you'd like to contribute an example, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -472,7 +405,7 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 
 این پروژه یک **سیستم تخصصی متناسب‌سازی رزومه** است: برای هر آگهی شغلی یک رزومه‌ی مخصوص همان آگهی، به‌جای یک رزومه‌ی عمومی برای همه‌ی آگهی‌ها. و تضمینش این است که هیچ‌چیزی خارج از تجربه‌ی واقعی‌ات وارد رزومه نمی‌شود، تا پشت هر خطش توی مصاحبه بتوانی بایستی.
 
-### چیزی که این رو از بقیه‌ی ابزارهای AI رزومه متمایز می‌کنه
+### این سیستم چه کار می‌کنه
 
 - **مصاحبه‌ی اکتشاف ۱۲ سؤالی** که با آگهی شغل و رزومه‌ی فعلی تو تطبیق داده می‌شه و وقتی جواب‌هات کلی و بی‌محتوا بشن، باهات بحث می‌کنه و چالشت می‌کشه
 - **تطبیق عمیق با آگهی**: استخراج خاموش ۱۵ کلیدواژه‌ی برتر، مقایسه‌ی شواهد-محور با رزومه‌ات (نقل دقیق خط منبع)، اسکن ۵ لایه‌ای برای پل‌های قابل انتقال
@@ -480,7 +413,6 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 - **پیشگیری از حس ترجمه‌ی AI در فارسی**: پنج الگوی ریتمی مشخص که فارسی AI رو لو می‌ده و باید اجتناب بشن
 - **هماهنگی با پلتفرم‌های ایرانی**: جاب‌ویژن، جابینجا، ایران‌تلنت، کاربوم؛ هر کدوم نیاز متفاوتی دارن
 - **تنظیمات RTL فنی** که توی Word و فرمت‌های ترکیبی فارسی-انگلیسی واقعاً درست رندر می‌شن
-- **داشبورد آفلاین**: خروجی چت رو توی [`dashboard/index.html`](dashboard/index.html) پیست کن تا رزومه رو به شکل واقعی، کنار نقشه‌ی کلیدواژه‌ها و نکته‌های مصاحبه ببینی؛ کاملاً آفلاین، رزومه‌ت از کامپیوترت خارج نمی‌شه
 - **طول رزومه بر اساس سنیوریتی**: تازه‌کار ۱ صفحه، میان‌رده ۱-۲، ارشد ۲، مدیر ۲-۳ (هم فارسی هم انگلیسی)
 - **عبارات ممنوع به‌صورت دوزبانه**: انگلیسی (results-driven، hardworking) + فارسی («به تنهایی»، «از صفر»، «من ساختم»)
 - **چارچوب‌های نوشتن بولت** بر اساس سطح تجربه (XYZ، STAR، CAR)
@@ -491,7 +423,7 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 
 ### شروع سریع
 
-۱. یه چت **کاملاً تازه** با Claude، ChatGPT، یا Gemini باز کن
+۱. یه چت **کاملاً تازه** با هر دستیار هوش مصنوعی که دوست داری باز کن (مثلاً Claude، ChatGPT، Gemini، Copilot، Grok یا DeepSeek)
 ۲. فایل مخصوص مسیرت رو انتخاب کن, برای رزومه‌ی فارسی معمولاً [`prompts/master-prompt-fa-full.md`](prompts/master-prompt-fa-full.md) (بازنویسی کامل) یا [`prompts/master-prompt-fa-quickfix.md`](prompts/master-prompt-fa-quickfix.md) (ویرایش سریع), متن کاملش رو کپی کن و توی چت پیست کن. راهنمای کامل انتخاب: [`prompts/README.md`](prompts/README.md). (فایل همه‌کاره‌ی [`prompts/master-prompt.md`](prompts/master-prompt.md) هم هست، ولی خیلی بلندتره و روی مدل‌های رایگان ممکنه جا نشه.)
 ۳. آگهی شغل و رزومه‌ی فعلیت رو وقتی پرسید بفرست
 ۴. به سؤال‌های مصاحبه‌ی اکتشاف صادقانه جواب بده

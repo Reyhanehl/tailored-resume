@@ -47,7 +47,7 @@ If you'd like to add a language, open an issue first to discuss scope and approa
 
 Use the [Bug Report template](.github/ISSUE_TEMPLATE/bug_report.md). Include:
 
-- Which LLM and plan you used (Claude/ChatGPT/Gemini, free/paid)
+- Which LLM and plan you used (Claude, ChatGPT, Gemini or another; free or paid)
 - Which version of the prompt
 - Steps to reproduce
 - What you expected

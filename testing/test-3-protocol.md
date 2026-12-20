@@ -40,7 +40,7 @@ Aim to cover every cell at least once across all testers. One tester can cover s
 | Language | English output, Persian output, and a cross case (Persian conversation → English resume) |
 | Market / seniority | At least one Western, one Iranian; spread across entry / mid / senior |
 
-The three V4 variants (`v4-lean`, `v4-compressed`, `v4-restated`) are a **separate A/B/C track** — see §6. They are structurally synced through v5.0.0 (name-first header, Professional + Technical skills split, role intro lines, bold bullet labels), so score them on header order like any other file. What they lack is Module 10 / Background Profile, the `resume-data` dashboard block, and — only where a file's own status note says so — the newest fine edits. Keep their results separate from the path-specific results.
+The three V4 variants (`v4-lean`, `v4-compressed`, `v4-restated`) are a **separate A/B/C track** (see §6). They are structurally synced through v5.0.0 (name-first header, Professional + Technical skills split, role intro lines, bold bullet labels), so score them on header order like any other file. What they lack is Module 10 / Background Profile and, only where a file's own status note says so, the newest fine edits. Keep their results separate from the path-specific results.
 
 ---
 
@@ -124,7 +124,7 @@ Fail conditions: a job title stacked **above** the name; the title line copying 
 The three V4 variants are still an open A/B/C question (which architecture — Lean, Compressed, Restated — best resists mid-conversation rule decay). If a tester runs a V4 variant:
 
 - Keep its scorecard **separate** from the path-specific results.
-- The V4 variants are structurally synced through v5.0.0 (name-first header, skills split, role intros, bullet labels), so **do** score them on Edit Y like any other file. What they lack is Module 10 / Background Profile, the `resume-data` dashboard block, and — only where a file's own status note says so — the newest fine edits (they live outside the `build.py` pipeline and are synced by hand).
+- The V4 variants are structurally synced through v5.0.0 (name-first header, skills split, role intros, bullet labels), so **do** score them on Edit Y like any other file. What they lack is Module 10 / Background Profile and, only where a file's own status note says so, the newest fine edits (they live outside the `build.py` pipeline and are synced by hand).
 - The decision after enough data: converge on one V4 architecture, retire the other two, and fold the winner's lesson back into the path-specific prompts. See [`docs/testing-status.md`](../docs/testing-status.md).
 
 ---

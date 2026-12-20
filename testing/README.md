@@ -30,7 +30,7 @@ If you prefer GitHub (e.g., you want public discussion of a specific finding, or
 
 1. Read [`test-protocol.md`](test-protocol.md) for the recommended approach
 2. Pick a prompt from [`../prompts/`](../prompts/) — the current recommended files are the 7 path-specific and universal prompts (see the [decision guide](../prompts/README.md#quick-decision-guide)); the historical V4 variants (`v4-lean.md`, `v4-compressed.md`, `v4-restated.md`) live in [`../prompts/alternative-architectures/`](../prompts/alternative-architectures/) and are tested as a separate architecture-comparison track
-3. Open a **fresh chat** with your chosen LLM (Claude / ChatGPT / Gemini)
+3. Open a **fresh chat** with your chosen LLM (Claude, ChatGPT, Gemini or any other)
 4. Paste the prompt
 5. Run through the flow with a real or representative job posting
 6. **Take the survey** — [Google Form](https://forms.gle/gkgyeaaL9TxbAXBCA) (English) or [Porsline](https://survey.porsline.ir/s/fThG3cXG) (Persian) — or open a [GitHub issue](../.github/ISSUE_TEMPLATE/test_feedback.md) if you prefer

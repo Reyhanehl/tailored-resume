@@ -2300,38 +2300,6 @@ After delivering the resume, give the user a **Tailoring Report** (under 150 wor
 
 ---
 
-## Machine-readable data block (emit right after the Tailoring Report)
-
-Immediately after the Tailoring Report, output a fenced code block tagged `resume-data` containing compact JSON. The project's local dashboard (`dashboard/index.html` in the repo) parses this block into visual insight cards; the user pastes your whole output there and gets charts with zero extra work. Rules: every value comes from the analysis you actually performed this session (keyword classification, Gap Visibility, Honesty Audit, calibrations); never invent or estimate a number you did not compute; omit any field that does not apply (e.g. `gaps` when none were found). Keys stay in English even in Persian sessions (it is machine-read); string values may be Persian.
-
-Schema and example:
-
-```resume-data
-{
-  "keywords": {
-    "present": 9, "weak": 3, "missing": 3, "total": 15,
-    "items": [
-      {"k": "pipeline generation", "s": "present", "in": ["summary", "experience", "skills"]},
-      {"k": "HubSpot", "s": "missing", "in": []}
-    ]
-  },
-  "gaps": [
-    {"skill": "HubSpot", "priority": "nice"},
-    {"skill": "SQL", "priority": "implied"}
-  ],
-  "honesty": {"claims_traced": 24, "flags_raised": 3, "flags_resolved": 3},
-  "calibration": {"seniority": "mid", "pages": "1-2", "skills_format": "A"},
-  "labels": [
-    {"label": "Creative Testing", "keyword": "creative testing"},
-    {"label": "Awards & Recognition", "keyword": null}
-  ]
-}
-```
-
-`keywords.items` carries all top-15 keywords with status `present` / `weak` / `missing` and which sections carry them; `gaps.priority` is `must` / `nice` / `implied` (from Gap Visibility); `labels` maps each bullet lead-in label to the posting keyword it mirrors (`null` for outcome-category labels). One line telling the user what it is and where to get the viewer: this block feeds the project's free offline dashboard, one HTML file at github.com/Reyhanehl/tailored-resume (dashboard/index.html: download once, double-click, paste this whole output to see the resume rendered with keyword-coverage and gap charts, and export PDF/Word). Safe to ignore otherwise.
-
----
-
 ## Visual formatting for the actual file
 
 After delivering Markdown, **remind the user** how to convert it to the final document:

@@ -23,7 +23,7 @@ Path-specific files are 21–49% smaller than the universal version and reduce t
 Real-world testing showed that free-tier Gemini and even Gemini Pro / Claude Pro can hit context limits with the long universal prompt, especially during the 12-question interview when each turn adds context. Path-specific files exclude content irrelevant to your specific use case (e.g., the English variants swap the ~320-line Iranian-market module — RTL rendering, the Jalali calendar, Persian prose rhythm, humility calibration, and Iranian job-platform guidance — for the much shorter Western-market one, about 230 lines lighter; Quick Fix variants drop the interview script). The universal version is still available if you want everything in one file or your situation crosses paths.
 
 ### Do I need to pay for anything?
-No. The prompt is free. You'll need access to an LLM (Claude, ChatGPT, Gemini), and the free tier of any of them works — though paid tiers tend to follow long prompts more reliably.
+No. The prompt is free. You'll need access to an AI chat assistant (Claude, ChatGPT, Gemini, Copilot, Grok, DeepSeek or another), and a free tier usually works, though paid tiers tend to follow long prompts more reliably.
 
 ### Which LLM works best?
 We test primarily on Claude (claude.ai), but the prompt is designed to work on any modern LLM. Paid models (Claude Opus or the Fable tier, paid ChatGPT, paid Gemini) generally hold these long prompts more reliably and write noticeably better prose — especially for the Persian/RTL rendering and the multi-step audit. On a free model: use a path-specific prompt rather than the universal one, prefer the standard version over the compressed twin, and fall back to the compressed twin only for the universal prompt, context-window limits, or when the standard version starts forgetting rules.
@@ -35,7 +35,7 @@ Custom GPTs, Claude Projects, Gemini Gems, and any "custom instructions" feature
 Full Rewrite Journey: 20–40 minutes (15–30 for the discovery interview + 5–10 for generation, summary iteration, honesty audit). Quick Rewrite: about 10 to 20 minutes. Quick Fix Mode: 5–10 minutes.
 
 ### Does it work with PDF resumes?
-You can upload a PDF resume if your LLM supports file uploads (Claude does, ChatGPT does, Gemini does in many tiers). Or paste the text directly. Both work.
+You can upload a PDF resume if your LLM supports file uploads (most major assistants do, Claude, ChatGPT and Gemini among them). Or paste the text directly. Both work.
 
 ### Can I run the prompt as a Claude Project / Custom GPT / Gemini Gem?
 Yes. On Claude, the simplest way is the ready-made skill in [`skills/tailored-resume/`](../skills/tailored-resume/); the README explains how to install it. For other platforms, the modular files in [`modules/`](../modules/) are made for this. Each full module is self-contained and opens with a short header holding its own name and description field, the same kind of header Agent Skills use. They are flat files, not packaged skill folders, so upload them as knowledge or instruction files. Some platforms load relevant modules dynamically based on conversation context. This doesn't contradict the "fresh chat" rule above: that warning is about environments with **other** rules active (a general-purpose Project or GPT with its own custom instructions), which interfere with the prompt's phase flow. A **dedicated** Project/GPT/Gem containing only this prompt and nothing else is fine.

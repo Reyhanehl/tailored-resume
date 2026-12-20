@@ -136,9 +136,9 @@
 
 ---
 
-## Section 2b — New questions for v5.0.0+ prompts (structure, summary, dashboard)
+## Section 2b — New questions for v5.0.0+ prompts (structure, summary)
 
-> Added 2026-07-18 after the structure upgrade (name-first header, role intros, bold bullet labels, skills split, Q13 summary, dashboard). These are already in the Google Form; on any older form, answer them in the open-feedback box.
+> Added 2026-07-18 after the structure upgrade (name-first header, role intros, bold bullet labels, skills split, Q13 summary). These are already in the Google Form; on any older form, answer them in the open-feedback box.
 
 ### N1. Which prompt file did you use?
 - A path-specific prompt (en/fa × full/quickfix/academic), standard version
@@ -168,13 +168,7 @@ Check all that rendered correctly:
 - The model invented things I didn't say
 - Didn't appear / N/A
 
-### N5. Did you open the dashboard (dashboard/index.html) to view your result?
-- Yes — helpful, would use again
-- Yes — not worth it (why?)
-- No — didn't know it existed
-- No — knew, didn't need it
-
-### N6. If you produced BOTH English and Persian versions: did the Persian feel like a native rewrite or a literal translation of the English?
+### N5. If you produced BOTH English and Persian versions: did the Persian feel like a native rewrite or a literal translation of the English?
 - Native rewrite
 - Mostly natural, some literal patches
 - Clearly literal translation

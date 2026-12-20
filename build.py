@@ -112,11 +112,16 @@ SKILL_DIR = ROOT / "skills" / SKILL_NAME
 TEMPLATES = ROOT / "templates"
 DIST = ROOT / "dist"
 
-# claude.ai accepts at most 200 characters here (checked at build time).
+# At most 1,024 characters: the Agent Skills format's limit, which claude.ai
+# uploads follow too. It is written unquoted into the YAML frontmatter, so it
+# must not contain ": " or " #". Both are checked at build time.
 SKILL_DESCRIPTION = (
     "Tailors a resume or academic CV to one job posting, in English or Persian "
-    "(Farsi), without inventing or inflating anything. Use for resume or CV "
-    "tailoring, rewriting or fixing."
+    "(Farsi), without inventing or inflating anything, and checks every claim "
+    "before delivery. Use whenever someone wants to tailor, rewrite, fix or check "
+    "a resume or CV for a job, PhD, postdoc or faculty application, or make it "
+    "ATS-friendly, and for the cover letter, length-limited motivation letter or "
+    "interview prep that follow (رزومه, سی‌وی, نامه پوششی, انگیزه‌نامه)."
 )
 SKILL_LICENSE = "CC-BY-NC-ND-4.0"
 
@@ -159,7 +164,7 @@ This skill is the Tailored Resume system packaged for Claude. It carries the sam
 - **Everything is here.** Every path is available in this skill: Full Rewrite Journey, Quick Rewrite, Quick Fix Mode and the academic CV path. Where a module says "this prompt" may lack a module, or points the user to another prompt file (`master-prompt-*.md`), ignore that and switch paths directly. "This prompt" in the modules means this skill.
 - **No fresh chat needed.** The modules' advice to paste the prompt into a fresh chat is for the paste-in prompts, not for this skill.
 - **If the first message already holds the task** (a posting, a resume or a request), still ask the language question first, then use what the user already sent instead of asking for it again.
-- **Repository leftovers.** Where a module mentions the project's `templates/` folder, the same templates are in `assets/`. The offline dashboard lives in the project's repository, not in this skill: still emit the machine-readable data block as the output module says, and mention the dashboard only if the user wants to view the result there.
+- **Repository leftovers.** Where a module mentions the project's `templates/` folder, the same templates are in `assets/`.
 - **Word templates** are in `assets/`: {assets}. If you can create files here and the user wants a Word file, fill a copy of the matching template with the approved resume; otherwise deliver Markdown as the output module describes.
 - **Language.** The modules are written in English with Persian message texts; talk to the user in the conversation language they choose.
 
@@ -192,8 +197,10 @@ def contents_list(body: str) -> str:
 
 def skill_text_files() -> dict:
     """Every text file of the skill folder, keyed by path inside the folder."""
-    if len(SKILL_DESCRIPTION) > 200:
-        raise SystemExit(f"SKILL_DESCRIPTION is {len(SKILL_DESCRIPTION)} characters; claude.ai allows 200.")
+    if len(SKILL_DESCRIPTION) > 1024:
+        raise SystemExit(f"SKILL_DESCRIPTION is {len(SKILL_DESCRIPTION)} characters; the limit is 1,024.")
+    if ": " in SKILL_DESCRIPTION or " #" in SKILL_DESCRIPTION:
+        raise SystemExit("SKILL_DESCRIPTION contains ': ' or ' #', which would break the YAML frontmatter.")
     files = {}
     rows = []
     for key, when in SKILL_REFERENCES:
