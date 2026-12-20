@@ -8,10 +8,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
-### Changed
-- Next milestones: Test 3 (formal structured testing, `testing/test-3-protocol.md`), native Persian review of the remaining Persian passages, and the Job Miner bot integration discussion.
+## [5.1.0] - 2026-12-21
 
-### Added (lessons from a real tailoring session, 2026-12-16; planned as 5.1.0)
+### Added (lessons from a real tailoring session, 2026-12-16)
 Triggered by lessons from real use of the system. Every rule is written generally, with no personal details.
 - **Quick Rewrite, a third path at the Depth Choice.** One message with three short questions per role (what was yours, one result, the tools used), a question about the posting's missing keywords and two optional closing questions, answered all at once, then a full new resume with every audit. For a resume that undersells the user when there is no time for the full interview; the option text says when to choose it and what it trades away. Industry resumes, in the full and universal prompts (Modules 00, 01, 06).
 - **Honesty now runs both ways.** A new 🔼 Undersold status and underselling check, an ownership probe in the interview ("which part was yours?") and a printed checklist line (Modules 00, 01, 05). The Persian humility calibration now says "modest, never false": solo work is never turned into team work (Module 04B).

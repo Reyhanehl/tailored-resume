@@ -6,8 +6,8 @@ type: software
 authors:
   - family-names: "Laam"
     given-names: "Reyhaneh"
-version: "5.0.0"
-date-released: "2026-07-19"
+version: "5.1.0"
+date-released: "2026-12-21"
 license: "CC-BY-NC-ND-4.0"
 keywords:
   - "resume"

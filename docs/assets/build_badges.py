@@ -11,7 +11,7 @@ BADGES = [
     ("License",    "CC BY-NC-ND 4.0",  "license",   ("#57606a", "#aeb8c2")),
     ("Languages",  "English | فارسی",   "languages", ("#2f6fc4", "#8fbcf2")),
     ("Works with", "Any LLM chat",      "works",     ("#7c5cd6", "#b7a4f2")),
-    ("Status",     "v5.0.0 Active",     "status",    ("#1d7a45", "#8ed0ab")),
+    ("Status",     "v5.1.0 Active",     "status",    ("#1d7a45", "#8ed0ab")),
     ("Setup",      "No API key, no install", "setup", ("#c2703d", "#e0a175")),
 ]
 

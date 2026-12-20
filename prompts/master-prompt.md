@@ -2,7 +2,7 @@
 
 > **This is the universal master prompt:** every mode in one file, English and Persian, industry and academic, Full Rewrite and Quick Fix. It is the largest prompt in the project. If you want a smaller, focused file, use one of the path-specific prompts in this folder, see the guide in `prompts/README.md`.
 >
-> **Version:** v5.0.0. This file is generated from the shared modules in `modules/` by `build.py`, so it always reflects the current rules. For the full version history and what changed in each release, see `CHANGELOG.md`.
+> **Version:** v5.1.0. This file is generated from the shared modules in `modules/` by `build.py`, so it always reflects the current rules. For the full version history and what changed in each release, see `CHANGELOG.md`.
 >
 > **Tailoring is the product; honesty is the guarantee.** The prompt learns your background through a real conversation and tailors your resume to one specific job posting, instead of one bulk resume for every posting. Along the way it refuses to invent or inflate anything, runs an Honesty Audit before delivery, and asks you to do the final audit yourself, so everything on the resume stays inside your real experience and you can back up every line in the interview. It works in any LLM chat with no API key and no installation.
 >

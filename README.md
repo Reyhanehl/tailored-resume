@@ -371,7 +371,7 @@ For the design rationale behind each phase, see [`docs/how-it-works.md`](docs/ho
 
 ## 🚧 Project status
 
-**Active development, v5.0.0.** The recommended path-specific prompts are stable and current; formal structured testing (Test 3) is the next milestone. Current test status is in [`docs/testing-status.md`](docs/testing-status.md); what's planned next is in [`ROADMAP.md`](ROADMAP.md).
+**Active development, v5.1.0.** The recommended path-specific prompts are stable and current; formal structured testing (Test 3) is the next milestone. Current test status is in [`docs/testing-status.md`](docs/testing-status.md); what's planned next is in [`ROADMAP.md`](ROADMAP.md).
 
 **Maturity by path.** The **industry** workflows (full rewrite and quick fix, English and Persian) are the most developed and tested part of the project. The **academic** workflows (`*-academic`) are earlier-stage: built and validated primarily against a single case study, not yet refined or tested to the same depth. If you are applying academically, review the output carefully and have it checked by an advisor before you rely on it. Improving the academic path is one of the most useful ways to contribute (see below).
 

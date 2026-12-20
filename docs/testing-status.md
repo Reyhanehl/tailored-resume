@@ -8,7 +8,7 @@ This document tracks the current state of testing.
 
 ## Current state
 
-**Active version:** v5.0.0. The recommended prompts are the module-built path-specific and universal files; they carry every current edit and the dedicated academic path.
+**Active version:** v5.1.0. The recommended prompts are the module-built path-specific and universal files; they carry every current edit and the dedicated academic path.
 **Next test round:** Test 3 (formal, structured), see [`../testing/test-3-protocol.md`](../testing/test-3-protocol.md). No variant has been through a formal structured test yet.
 
 ---
