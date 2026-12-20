@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
-  <img src="docs/assets/banner-light.svg" alt="Tailored Resume؛ برای هر آگهی شغلی یک رزومه، هر خطش توی مصاحبه قابل دفاع" width="840">
+  <img src="docs/assets/banner-light.svg" alt="Tailored Resume؛ هر آگهی رزومه‌ی خودش رو می‌گیره و هیچ خطش بی‌پشتوانه نیست" width="840">
 </picture>
 
 <br>

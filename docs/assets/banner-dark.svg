@@ -22,8 +22,8 @@
   <!-- wordmark -->
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="205" y="78" font-size="46" font-weight="700" fill="#f9fafb">Tailored Resume</text>
-    <text x="207" y="112" font-size="19" fill="#9ca3af">One resume per posting. Every line defensible in the interview.</text>
-    <text x="207" y="146" font-size="17" fill="#9ca3af" direction="rtl" unicode-bidi="plaintext" text-anchor="end">&#x200F;برای هر آگهی یک رزومه، که پشت هر خطش می‌تونی بایستی</text>
+    <text x="207" y="112" font-size="19" fill="#9ca3af">Every job gets its own resume. Every line stays true.</text>
+    <text x="207" y="146" font-size="17" fill="#9ca3af" direction="rtl" unicode-bidi="plaintext" text-anchor="end">&#x200F;هر آگهی رزومه‌ی خودش رو می‌گیره و هیچ خطش بی‌پشتوانه نیست</text>
     <text x="207" y="172" font-size="14" fill="#6b7280">English + &#x641;&#x627;&#x631;&#x633;&#x6CC;&#160;&#160;&#183;&#160;&#160;Works in any LLM chat&#160;&#160;&#183;&#160;&#160;No API key, no fees</text>
   </g>
 </svg>

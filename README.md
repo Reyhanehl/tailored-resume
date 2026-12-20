@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
-  <img src="docs/assets/banner-light.svg" alt="Tailored Resume, one resume per posting, every line defensible in the interview" width="840">
+  <img src="docs/assets/banner-light.svg" alt="Tailored Resume. Every job gets its own resume. Every line stays true." width="840">
 </picture>
 
 <br>
@@ -418,7 +418,7 @@ Built iteratively from real test feedback over many iterations. Special thanks t
 <a id="farsi"></a>
 ## 🇮🇷 فارسی
 
-این پروژه یک **سیستم تخصصی متناسب‌سازی رزومه** است: برای هر آگهی شغلی یک رزومه‌ی مخصوص همان آگهی، به‌جای یک رزومه‌ی عمومی برای همه‌ی آگهی‌ها. و تضمینش این است که هیچ‌چیزی خارج از تجربه‌ی واقعی‌ات وارد رزومه نمی‌شود، تا پشت هر خطش توی مصاحبه بتوانی بایستی.
+این پروژه یک **سیستم تخصصی متناسب‌سازی رزومه** است: برای هر آگهی شغلی یک رزومه‌ی مخصوص همان آگهی، به‌جای یک رزومه‌ی عمومی برای همه‌ی آگهی‌ها. و تضمینش این است که هیچ‌چیزی خارج از تجربه‌ی واقعی‌ات وارد رزومه نمی‌شود، تا هیچ خطش بی‌پشتوانه نماند.
 
 ### این سیستم چه کار می‌کنه
 

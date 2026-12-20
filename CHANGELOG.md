@@ -8,6 +8,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+- **New tagline, chosen by the owner.** English: "Every job gets its own resume. Every line stays true." Persian: «هر آگهی رزومه‌ی خودش رو می‌گیره و هیچ خطش بی‌پشتوانه نیست». It replaces "One resume per posting. Every line defensible in the interview." and its Persian line, which read like a translation. Updated in the README banner (light and dark), the banner's alt text in both READMEs and the Persian summary in README.md.
+
 ## [5.1.0] - 2026-12-21
 
 ### Added (lessons from a real tailoring session, 2026-12-16)
